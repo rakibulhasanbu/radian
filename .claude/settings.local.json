@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:radianbd.com)",
+      "Bash(curl -s \"https://radianbd.com/\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(awk '{print $NF}')",
+      "Bash(grep -oE \"--[a-z-]+:\\\\s*#[0-9A-Fa-f]+\")",
+      "Bash(curl -s https://radianbd.com/)",
+      "Read(//tmp/**)",
+      "Bash(curl *)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm typecheck *)",
+      "Bash(node -e \"require.resolve\\('swiper/css'\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('swiper/css/pagination'\\)\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('swiper/css/navigation'\\)\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('swiper/react'\\)\\)\")",
+      "Bash(node -e \"console.log\\(require.resolve\\('swiper/css/autoplay'\\)\\)\")",
+      "Bash(pnpm build *)"
+    ]
+  }
+}
