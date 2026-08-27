@@ -1,5 +1,7 @@
 import authReducer from "@/features/auth/slice";
 import { api } from "@/redux/api";
+import cartReducer from "@/redux/slices/cart-slice";
+import uiReducer from "@/redux/slices/ui-slice";
 import { combineReducers, configureStore } from "@reduxjs/toolkit";
 import {
   FLUSH,
@@ -22,11 +24,18 @@ const persistConfig = {
     storage: storage,
     whitelist: ["accessToken", "user"],
   },
+  cart: {
+    key: `${STORE_KEY_PREFIX}_cart`,
+    storage: storage,
+    whitelist: ["items"],
+  },
 };
 
 const rootReducer = combineReducers({
   [api.reducerPath]: api.reducer,
   auth: persistReducer(persistConfig.auth, authReducer),
+  cart: persistReducer(persistConfig.cart, cartReducer),
+  ui: uiReducer,
 });
 
 export const store = configureStore({
