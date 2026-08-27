@@ -27,7 +27,7 @@ import {
   ROUND_CATEGORIES,
   SUB_CATEGORIES,
   TESTIMONIALS,
-} from "@/data/home-data"
+} from "@/data/data"
 
 export function HomePageClient() {
   const [isCartOpen, setCartOpen] = useState(false)

@@ -4,7 +4,7 @@ import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay, Pagination } from "swiper/modules"
 import Image from "next/image"
 import { ArrowRight, Calendar } from "lucide-react"
-import type { BlogPost } from "@/data/home-data"
+import type { BlogPost } from "@/data/data"
 
 export function BlogSection({ posts }: { posts: BlogPost[] }) {
   return (

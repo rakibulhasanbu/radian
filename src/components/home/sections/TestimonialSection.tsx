@@ -3,7 +3,7 @@
 import { Swiper, SwiperSlide } from "swiper/react"
 import { Autoplay, Pagination } from "swiper/modules"
 import { Star } from "lucide-react"
-import type { Testimonial } from "@/data/home-data"
+import type { Testimonial } from "@/data/data"
 
 function QuoteIcon() {
   return (
@@ -50,7 +50,7 @@ export function TestimonialSection({ testimonials }: { testimonials: Testimonial
                 </div>
                 <div>
                   <p className="font-semibold text-[#222831] text-sm">{t.author}</p>
-                  <p className="text-xs text-gray-400">{t.role}</p>
+                  <p className="text-xs text-gray-400">Verified Customer</p>
                 </div>
               </div>
             </SwiperSlide>

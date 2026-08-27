@@ -1,4 +1,4 @@
-import type { Product } from "@/data/home-data"
+import type { Product } from "@/data/data"
 import { ProductCard } from "../ui/ProductCard"
 
 export function ProductSection({ products }: { products: Product[] }) {

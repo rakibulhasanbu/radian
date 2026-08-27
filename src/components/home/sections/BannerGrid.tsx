@@ -1,5 +1,5 @@
 import Image from "next/image"
-import type { BannerGridItem } from "@/data/home-data"
+import type { BannerGridItem } from "@/data/data"
 
 export function BannerGrid({ banners }: { banners: BannerGridItem[] }) {
   return (

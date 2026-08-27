@@ -1,6 +1,6 @@
 import Image from "next/image"
 import { ShoppingCart, Star } from "lucide-react"
-import type { Product } from "@/data/home-data"
+import type { Product } from "@/data/data"
 
 export function ProductCard({ product }: { product: Product }) {
   return (

@@ -1,4 +1,4 @@
-import type { SubCategory } from "@/data/home-data"
+import type { SubCategory } from "@/data/data"
 
 export function CategoryList({ subCategories }: { subCategories: SubCategory[] }) {
   return (

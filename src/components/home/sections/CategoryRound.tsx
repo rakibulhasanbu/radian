@@ -1,5 +1,5 @@
 import Image from "next/image"
-import type { RoundCategory } from "@/data/home-data"
+import type { RoundCategory } from "@/data/data"
 
 export function CategoryRound({ categories }: { categories: RoundCategory[] }) {
   return (

@@ -36,11 +36,13 @@ behaviour across mobile/tablet/desktop breakpoints.
 - [Map host, build vs plan, page scope, data source](map.md#charting): local-markdown map; execute in-map; template pages (data-driven, every category URL works); scrape real content + assets from the live site.
 - [Inventory radianbd.com pages, sections, and design tokens](tickets/01-inventory-pages-and-design-tokens.md): getCommerce SaaS storefront, Poppins font. URLs — product `/product/<slug>`, category `/category/<Slug>?page=N&filter_sort_by=`, cart is an offcanvas drawer (no `/cart` page), `/checkout` is auth-gated, CMS `/page/<slug>` (about-us, privacy-policy, terms-conditions, shipping-policy, return-refund-policy), `/contact`, `/faq`, blog list `/blogs` + detail `/blog/details/<slug><id>`, `/track/order`. Homepage section order + design tokens (brand `#d4145a`, container 1320px, radius 4/8/16/24/30, section padding 40px 0, breakpoints 576/768/992/1200/1320) in the research doc.
 - [Catalogue radianbd.com data shapes and scrape sources](tickets/02-catalogue-data-shapes-and-scrape-sources.md): static HTML scrape only (no API); seed from `sitemap.xml` (393 URLs — 201 products, ~25 real categories among 167 category/filter URLs, 6 blog posts). Structured sources: per-product JSON-LD + inline GA4 `dataLayer items[]`. 12 entities + nav tree + rails specified with field types & sample records. Scrape the full catalogue. `home-data.ts` needs extra Product fields + new models (nav tree, FAQ, footer, occasion/gift cards).
+- [Decide data.ts structure and src/data module layout](tickets/03-decide-data-module-structure.md): per-domain files under `src/data/` re-exported from a `data.ts` barrel (import `@/data/data`); `home-data.ts` deleted. Product stores `price` + `originalPrice` + `discount`. One `CATEGORIES` array with `type:"category"|"filter"` so every `/category/<slug>` resolves. Rich prose (product & blog `content`) is TipTap JSON rendered read-only via new `<RichText>` (`src/components/shared/rich-text.tsx`); spec/keywords/tags stay structured arrays. `id`+`slug` identity, `Testimonial.role` dropped. Types + seed data landed; build green. Full population split out to [Build the scraper and populate the data layer](tickets/11-build-scraper-and-populate-data.md).
 
 ## Not yet specified
 
-- Image handling in components: `next/image` vs plain `<img>`, static import vs
-  `/public`, optimization/sizing, responsive `srcset`.
+- Image handling in components: `next/image` vs plain `<img>`, static import
+  from `src/assets/images` vs `/public`, optimization/sizing, responsive
+  `srcset` (resolved in principle by ticket 04; exact per-component approach TBD).
 - Interactivity depth: does add-to-cart / wishlist / cart sidebar actually mutate
   redux-persist state, or is it visual-only?
 - Currency/number formatting (৳), any i18n.
