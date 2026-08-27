@@ -586,6 +586,38 @@ async function scrapeFaqs(): Promise<{ id: number; question: string; answer: str
 }
 
 // ====================================================================
+//  7. cms pages  (/page/<slug>)
+// ====================================================================
+const CMS_SLUGS = [
+  "about-us",
+  "privacy-policy",
+  "terms-conditions",
+  "shipping-policy",
+  "return-refund-policy",
+]
+
+async function scrapeCmsPages(): Promise<
+  { slug: string; title: string; content: unknown | null }[]
+> {
+  const out: { slug: string; title: string; content: unknown | null }[] = []
+  for (const slug of CMS_SLUGS) {
+    const html = await fetchText(`${ORIGIN}/page/${slug}`)
+    if (!html) continue
+    const $ = cheerio.load(html)
+    const title = decodeEntities(
+      clean($(".page-title").first().text() || $("h1").first().text() || slug),
+    )
+    const bodyHtml =
+      $(".page-content .content-title-section").first().html() ||
+      $(".page-content .container").first().html() ||
+      $(".page-content").first().html() ||
+      ""
+    out.push({ slug, title, content: htmlToTipTap(bodyHtml) })
+  }
+  return out
+}
+
+// ====================================================================
 //  serialisation
 // ====================================================================
 const j = (v: unknown) => JSON.stringify(v, null, 2)
@@ -627,6 +659,9 @@ async function main() {
 
   console.log("6/6 faq …")
   const faqs = await scrapeFaqs()
+
+  console.log("7/7 cms pages …")
+  const sitePages = await scrapeCmsPages()
 
   // register hero / card / testimonial images
   home.heroBanners.forEach((b, i) =>
@@ -760,6 +795,20 @@ export const getBlogPostBySlug = (slug: string): BlogPost | undefined =>
 import type { Faq } from "./types"
 
 export const FAQS: Faq[] = ${j(faqs)}
+`,
+  )
+
+  // ---------------- pages.ts ----------------
+  writeData(
+    "pages.ts",
+    `${banner}
+import type { SitePage } from "./types"
+
+/** Static CMS pages served at /page/<slug>, body converted to TipTap JSON. */
+export const SITE_PAGES: SitePage[] = ${j(sitePages)}
+
+export const getSitePageBySlug = (slug: string): SitePage | undefined =>
+  SITE_PAGES.find((p) => p.slug === slug)
 `,
   )
 

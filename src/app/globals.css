@@ -6,6 +6,8 @@
 @import "swiper/css/pagination";
 @import "swiper/css/autoplay";
 
+@plugin "@tailwindcss/typography";
+
 @custom-variant dark (&:is(.dark *));
 
 :root {

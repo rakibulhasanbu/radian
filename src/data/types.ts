@@ -127,6 +127,15 @@ export type FooterContact = {
 
 export type Faq = { id: number; question: string; answer: string }
 
+/* --------------------------------------------------------- cms pages ---- */
+
+/** A static CMS page served at /page/<slug> (about-us, privacy-policy, ...). */
+export type SitePage = {
+  slug: string
+  title: string
+  content: TipTapContent | null
+}
+
 /* --------------------------------------------------------- home cards ---- */
 
 export type OccasionCard = { id: number; label: string; slug: string; image: string }
