@@ -3,7 +3,7 @@
 Parent: map.md
 Type: wayfinder:grilling
 Status: open
-Assignee:
+Assignee: rakibulhasanbu@gmail.com
 Blocked-by: 01-inventory-pages-and-design-tokens.md
 
 ## Question

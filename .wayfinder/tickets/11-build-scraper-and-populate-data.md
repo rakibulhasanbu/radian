@@ -3,7 +3,7 @@
 Parent: map.md
 Type: wayfinder:task
 Status: open
-Assignee:
+Assignee: rakibulhasanbu@gmail.com
 Blocked-by: 03-decide-data-module-structure.md
 
 ## Question
