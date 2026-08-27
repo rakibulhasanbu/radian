@@ -27,14 +27,15 @@ behaviour across mobile/tablet/desktop breakpoints.
   Build is green; only `/` and `/auth/*` routes exist.
 - Skills every session should consult: `frontend-design`, `design-taste-frontend`,
   `playwright-cli` (for the visual/responsive testing tickets).
-- Live site is reachable (HTTP 200). Product detail URL pattern still unknown
-  (guessed `/product/<slug>` 404s) — research ticket to confirm.
+- Live site is reachable (HTTP 200). URL patterns confirmed in ticket 01.
 
 ## Decisions so far
 
 <!-- one line per closed ticket, then zoom the link for detail -->
 
 - [Map host, build vs plan, page scope, data source](map.md#charting): local-markdown map; execute in-map; template pages (data-driven, every category URL works); scrape real content + assets from the live site.
+- [Inventory radianbd.com pages, sections, and design tokens](tickets/01-inventory-pages-and-design-tokens.md): getCommerce SaaS storefront, Poppins font. URLs — product `/product/<slug>`, category `/category/<Slug>?page=N&filter_sort_by=`, cart is an offcanvas drawer (no `/cart` page), `/checkout` is auth-gated, CMS `/page/<slug>` (about-us, privacy-policy, terms-conditions, shipping-policy, return-refund-policy), `/contact`, `/faq`, blog list `/blogs` + detail `/blog/details/<slug><id>`, `/track/order`. Homepage section order + design tokens (brand `#d4145a`, container 1320px, radius 4/8/16/24/30, section padding 40px 0, breakpoints 576/768/992/1200/1320) in the research doc.
+- [Catalogue radianbd.com data shapes and scrape sources](tickets/02-catalogue-data-shapes-and-scrape-sources.md): static HTML scrape only (no API); seed from `sitemap.xml` (393 URLs — 201 products, ~25 real categories among 167 category/filter URLs, 6 blog posts). Structured sources: per-product JSON-LD + inline GA4 `dataLayer items[]`. 12 entities + nav tree + rails specified with field types & sample records. Scrape the full catalogue. `home-data.ts` needs extra Product fields + new models (nav tree, FAQ, footer, occasion/gift cards).
 
 ## Not yet specified
 
