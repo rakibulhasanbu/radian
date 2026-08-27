@@ -1,0 +1,58 @@
+# Clone radianbd.com as a static, data-driven site
+
+Labels: wayfinder:map
+Tracker: local-markdown (no issue tracker configured; run `/setup-matt-pocock-skills` to change)
+
+## Destination
+
+A running local clone of radianbd.com covering the homepage plus one real
+template each for: category listing, product detail, cart, checkout, and the
+static pages (about, contact, blog list/detail, policy pages, track order).
+Every image is downloaded into `src/assets/images` (no remote URLs). All content
+lives in typed arrays in `src/data` (`data.ts` and/or per-domain files). Every
+category/product URL renders from that data. The result is verified three ways:
+visual parity vs the live site, data completeness/correctness, and responsive
+behaviour across mobile/tablet/desktop breakpoints.
+
+## Notes
+
+- **Execution is in-map** (overrides wayfinder's plan-only default): tickets
+  produce real code, downloaded assets, populated data, and test results.
+- Domain: Next.js 16 (App Router, Turbopack), React 19, Tailwind v4, shadcn,
+  swiper, redux-toolkit + redux-persist, framer-motion. Brand tokens already in
+  `src/app/globals.css` (`--radian-primary: #470063`, `--radian-secondary: #ce43ec`).
+- Prior session already built the homepage: `src/components/home/**`
+  (Header, Footer, MobileMenu, CartSidebar, all sections, ProductCard) and a
+  partial `src/data/home-data.ts` pointing at `app-area.radianbd.com` CDN URLs.
+  Build is green; only `/` and `/auth/*` routes exist.
+- Skills every session should consult: `frontend-design`, `design-taste-frontend`,
+  `playwright-cli` (for the visual/responsive testing tickets).
+- Live site is reachable (HTTP 200). Product detail URL pattern still unknown
+  (guessed `/product/<slug>` 404s) — research ticket to confirm.
+
+## Decisions so far
+
+<!-- one line per closed ticket, then zoom the link for detail -->
+
+- [Map host, build vs plan, page scope, data source](map.md#charting): local-markdown map; execute in-map; template pages (data-driven, every category URL works); scrape real content + assets from the live site.
+
+## Not yet specified
+
+- Image handling in components: `next/image` vs plain `<img>`, static import vs
+  `/public`, optimization/sizing, responsive `srcset`.
+- Interactivity depth: does add-to-cart / wishlist / cart sidebar actually mutate
+  redux-persist state, or is it visual-only?
+- Currency/number formatting (৳), any i18n.
+- Carousel/animation fidelity vs the live site (hero slider, testimonials, product rails).
+- SEO long-form content + FAQ accordion on the homepage — reproduce verbatim or summarise?
+- Pagination behaviour with static data (client-side slice vs route param).
+- Blog content volume — how many posts, full bodies or excerpts.
+- Search modal behaviour with static data.
+- Deployment / hosting of the static clone.
+
+## Out of scope
+
+- Real backend, API, or database; live product inventory sync.
+- Checkout payment gateway integration; real order placement.
+- Auth flows beyond the existing `src/features/auth` scaffold.
+- Order-tracking backend, account dashboard data, admin panel.
