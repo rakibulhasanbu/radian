@@ -16,7 +16,7 @@ export function CategoryStyle1({ categories }: { categories: Category[] }) {
               >
                 <div className="relative w-20 h-20 rounded-2xl overflow-hidden border border-[#cccccc] bg-gray-50 group-hover:border-[#ce43ec] group-hover:shadow-md transition-all duration-300">
                   <Image
-                    src={cat.image ?? "https://app-area.radianbd.com/category_images/gxYhb1753351799.png"}
+                    src={cat.image ?? "/images/categories/flowers.png"}
                     alt={cat.name}
                     fill
                     className="object-cover transition-transform duration-300 group-hover:scale-110"

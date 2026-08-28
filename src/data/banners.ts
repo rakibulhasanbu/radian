@@ -5,19 +5,19 @@ import type { Banner, BannerGridItem, RoundCategory } from "./types"
 export const BANNERS: Banner[] = [
   {
     "id": 1,
-    "src": "https://app-area.radianbd.com/banner/GtB6N1780483078.png",
+    "src": "/images/banners/hero-1.png",
     "alt": "Radian Main Banner",
     "href": "/product/luxury-100-red-roses-bouquet-wrapped-in-premium-black-paper-perfect-for-proposal-anniversary-valentines-day"
   },
   {
     "id": 2,
-    "src": "https://app-area.radianbd.com/banner/77TfN1779704840.png",
+    "src": "/images/banners/hero-2.png",
     "alt": "Radian Birthday",
     "href": "/category/Birthday"
   },
   {
     "id": 3,
-    "src": "https://app-area.radianbd.com/banner/gYlCs1779704877.png",
+    "src": "/images/banners/hero-3.png",
     "alt": "Radian Anniversary",
     "href": "/category/Anniversary"
   }
@@ -27,13 +27,13 @@ export const BANNERS: Banner[] = [
 export const BANNER_GRID_ITEMS: BannerGridItem[] = [
   {
     "id": 1,
-    "src": "https://app-area.radianbd.com/banner/77TfN1779704840.png",
+    "src": "/images/banners/hero-2.png",
     "alt": "Radian Birthday",
     "href": "/category/Birthday"
   },
   {
     "id": 2,
-    "src": "https://app-area.radianbd.com/banner/gYlCs1779704877.png",
+    "src": "/images/banners/hero-3.png",
     "alt": "Radian Anniversary",
     "href": "/category/Anniversary"
   }
@@ -44,25 +44,25 @@ export const ROUND_CATEGORIES: RoundCategory[] = [
   {
     "id": 1,
     "name": "Birthday Gifts",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Birthday_400x400.jpg",
+    "image": "/images/occasions/birthday.jpg",
     "slug": "Birthday"
   },
   {
     "id": 2,
     "name": "Anniversary Gifts",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Anniversary_400x400.jpg",
+    "image": "/images/occasions/anniversary.jpg",
     "slug": "Anniversary"
   },
   {
     "id": 3,
     "name": "Gifts for Him",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Gift_for_him_400x400.jpg",
+    "image": "/images/occasions/for-him.jpg",
     "slug": "For-Him"
   },
   {
     "id": 4,
     "name": "Gifts for Her",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Gift_for_her_400x400.jpg",
+    "image": "/images/occasions/for-her.jpg",
     "slug": "For-Her"
   }
 ]

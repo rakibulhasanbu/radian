@@ -2,7 +2,7 @@
 
 Parent: map.md
 Type: wayfinder:prototype
-Status: resolved
+Status: closed
 Assignee: wayfinder
 Blocked-by: 03-decide-data-module-structure.md, 05-decide-route-architecture.md
 

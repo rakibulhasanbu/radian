@@ -7,25 +7,25 @@ export const OCCASION_CARDS: OccasionCard[] = [
     "id": 1,
     "label": "Birthday Gifts",
     "slug": "Birthday",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Birthday_400x400.jpg"
+    "image": "/images/occasions/birthday.jpg"
   },
   {
     "id": 2,
     "label": "Anniversary Gifts",
     "slug": "Anniversary",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Anniversary_400x400.jpg"
+    "image": "/images/occasions/anniversary.jpg"
   },
   {
     "id": 3,
     "label": "Gifts for Him",
     "slug": "For-Him",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Gift_for_him_400x400.jpg"
+    "image": "/images/occasions/for-him.jpg"
   },
   {
     "id": 4,
     "label": "Gifts for Her",
     "slug": "For-Her",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Gift_for_her_400x400.jpg"
+    "image": "/images/occasions/for-her.jpg"
   }
 ]
 
@@ -35,67 +35,67 @@ export const GIFT_FOR_CARDS: GiftForCard[] = [
     "id": 1,
     "label": "Women",
     "slug": "women",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Women1_400x400.jpg"
+    "image": "/images/gift-for/women.jpg"
   },
   {
     "id": 2,
     "label": "Men",
     "slug": "Men",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Man%20(1).jpg"
+    "image": "/images/gift-for/men.jpg"
   },
   {
     "id": 3,
     "label": "Sister",
     "slug": "Sister",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Sister%20(1).jpg"
+    "image": "/images/gift-for/sister.jpg"
   },
   {
     "id": 4,
     "label": "Husband",
     "slug": "Husband",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Husband%20(1).jpg"
+    "image": "/images/gift-for/husband.jpg"
   },
   {
     "id": 5,
     "label": "Wife",
     "slug": "Wife",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Wife%20(1).jpg"
+    "image": "/images/gift-for/wife.jpg"
   },
   {
     "id": 6,
     "label": "Father",
     "slug": "Father",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Father%20(1).jpg"
+    "image": "/images/gift-for/father.jpg"
   },
   {
     "id": 7,
     "label": "Teacher",
     "slug": "Teacher",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Teacher1_400x400.jpg"
+    "image": "/images/gift-for/teacher.jpg"
   },
   {
     "id": 8,
     "label": "Mother",
     "slug": "Mother",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Mother%20(1).jpg"
+    "image": "/images/gift-for/mother.jpg"
   },
   {
     "id": 9,
     "label": "Boss",
     "slug": "Boss",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Boss%20(1).jpg"
+    "image": "/images/gift-for/boss.jpg"
   },
   {
     "id": 10,
     "label": "Best Friend",
     "slug": "Best-Friend",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Best%20friend%20(2).jpg"
+    "image": "/images/gift-for/best-friend.jpg"
   },
   {
     "id": 11,
     "label": "Brother",
     "slug": "Brother",
-    "image": "https://app-area.radianbd.com/storage/photos/1/Brother%20(1).jpg"
+    "image": "/images/gift-for/brother.jpg"
   }
 ]
 
@@ -124,7 +124,7 @@ export const PRODUCT_RAILS: ProductRail[] = [
 export const PAYMENT_ICONS: PaymentIcon[] = [
   {
     "id": 1,
-    "src": "https://app-area.radianbd.com/company_logo/payment-methods.png",
+    "src": "/images/company/payment-methods.png",
     "alt": "Accepted payment methods"
   }
 ]

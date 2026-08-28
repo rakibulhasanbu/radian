@@ -7,77 +7,77 @@ export const TESTIMONIALS: Testimonial[] = [
     "author": "samiul",
     "text": "Thanks to ami apnk dibo 🤲 Apni hlp krsen onk vai ❤️ Raate cll dibo r o kichu plan ache 📞 Help korben 🙏",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/0Xz1D1757744232.png"
+    "image": "/images/testimonials/1.png"
   },
   {
     "id": 2,
     "author": "Ibrahim",
     "text": "I recently purchased a birthday present from here, and I couldn’t be happier with my online shopping experience. Their website was user-friendly, making it easy to find the perfect item. The checkout process was smooth, and I received my order promptly",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/LmNNU1757744064.png"
+    "image": "/images/testimonials/2.png"
   },
   {
     "id": 3,
     "author": "Sabbir",
     "text": "If you want to give something to your special person and also want to hide your privacy, then you've chosen the best gift shop. They would ensure your privacy from their end. Best one. ❤️",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/OLwyD1757743677.png"
+    "image": "/images/testimonials/3.png"
   },
   {
     "id": 4,
     "author": "Tania",
     "text": "ওকে, থ্যাংক ইউ ভাইয়া ❤️ ঠিক টাইমে পৌঁছেছে দেওয়ার জন্য",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/uBOX31757743412.png"
+    "image": "/images/testimonials/4.png"
   },
   {
     "id": 5,
     "author": "Srabon",
     "text": "Vhiya Like korse",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/YkS021757743259.png"
+    "image": "/images/testimonials/5.png"
   },
   {
     "id": 6,
     "author": "Saidul Islam",
     "text": "Onk sundor ❤️Hoise Vaiya 🥺",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/co7UK1757743082.png"
+    "image": "/images/testimonials/6.png"
   },
   {
     "id": 7,
     "author": "Md Mazharul Islam",
     "text": "Thank You Radian BD, I can't explain how happy she was! ❤️ You guys are excellent❤️",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/afY101757742932.png"
+    "image": "/images/testimonials/7.png"
   },
   {
     "id": 8,
     "author": "Istak Hossain",
     "text": "Joss Brother 😍",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/52FFM1757742759.png"
+    "image": "/images/testimonials/8.png"
   },
   {
     "id": 9,
     "author": "Darshona",
     "text": "Thank you so much via... 🥰 ato din a akta page pailam Believe korar moto.❤️❤️❤️ Ami bar bar apnar thake gift nebo.💝💝",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/Ieiu91757742659.png"
+    "image": "/images/testimonials/9.png"
   },
   {
     "id": 10,
     "author": "Dola Chowdhury",
     "text": "In sha Allah Bhaiya… Thank you bolte cai na… Ami cai amar baby hole apnara o ashen sei program e. In sha Allah apnake janabo.❤️",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/SFc5U1757740682.png"
+    "image": "/images/testimonials/10.png"
   },
   {
     "id": 11,
     "author": "Mazharul Haque",
     "text": "just bought this master piece looks absolutely stunning",
     "rating": 0,
-    "image": "https://app-area.radianbd.com/testimonial/6sllp1757740289.jpg"
+    "image": "/images/testimonials/11.jpg"
   }
 ]
 

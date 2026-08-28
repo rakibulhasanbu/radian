@@ -5,8 +5,14 @@
  * with plain HTML scraping (cheerio + jsdom, no headless browser) and
  * regenerates every `src/data/*.ts` data file plus `src/data/_image-manifest.json`.
  *
- * Run:  pnpm dlx tsx scripts/scrape.ts
- *       (or `pnpm add -D tsx` once, then `pnpm tsx scripts/scrape.ts`)
+ * Run:  pnpm scrape
+ *       (= `tsx scripts/scrape.ts && python3 scripts/localize-images.py`)
+ *
+ * This script emits data with the live `app-area.radianbd.com` image URLs plus
+ * `_image-manifest.json` mapping each to a local path. `scripts/localize-images.py`
+ * (wayfinder ticket 04) then downloads every image into `public/images/**` and
+ * rewrites the data files + component literals to `/images/**`. Run it after any
+ * re-scrape or the data layer will point back at the CDN.
  *
  * Politeness: sequential requests, ~300ms delay, UA "Mozilla/5.0", retry x3.
  */
@@ -835,7 +841,7 @@ export const getSitePageBySlug = (slug: string): SitePage | undefined =>
   const paymentIcons = [
     {
       id: 1,
-      src: "https://app-area.radianbd.com/company_logo/payment-methods.png",
+      src: "https://app-area.radianbd.com/company_logo/cRxqA1720483781.png",
       alt: "Accepted payment methods",
     },
   ]

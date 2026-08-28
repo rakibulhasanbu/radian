@@ -40,7 +40,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         {/* Header */}
         <div className="flex items-center justify-between p-4 border-b border-[#cccccc]">
           <Image
-            src="https://app-area.radianbd.com/company_logo/gMVbz1752065174.webp"
+            src="/images/company/logo.webp"
             alt="Radian"
             width={120}
             height={36}

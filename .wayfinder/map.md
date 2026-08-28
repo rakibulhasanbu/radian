@@ -44,13 +44,15 @@ behaviour across mobile/tablet/desktop breakpoints.
 
 - [Prototype the category listing page](tickets/06-prototype-category-listing-page.md): `/category/[slug]` server page → client `CategoryBrowser` island (`src/components/shop/`). Interactive client-side over the in-memory product array: sort (latest/oldest/price), per-page (16/20/24/36), numbered pagination, max-price cap, "Showing X-Y of N". Brand/flag filters dropped (not in data); subcategories render as nav links. Reuses `ProductCard`.
 - [Prototype the product detail page](tickets/07-prototype-product-detail-page.md): `/product/[slug]` server page + `src/components/shop/` client islands — `product-gallery` (thumb switcher), `product-purchase` (qty stepper + add-to-cart + WhatsApp/call), `product-tabs` (Specification/Description/Reviews). Related rail via `getProductsByCategory`. Add-to-cart mutates redux-persist; delivery-date/gift options dropped (no model).
+- [Download all live images into the repo](tickets/04-download-images-to-assets.md): images live in `public/images/**` referenced by root-relative `/images/...` strings (not `src/assets` + import). `scripts/localize-images.py` (`pnpm localize-images`, chained into `pnpm scrape`) downloads every manifest + `src/`-referenced CDN URL and rewrites all data files + component literals. Fixed a dead payment-strip URL. `next.config.mjs` `remotePatterns` emptied. Final: **647 files, 339 MB** (`public/images/products` = 333 MB). No `app-area.radianbd.com` image URL remains in `src/` except `_image-manifest.json` (the mapping record).
+- [Define the test plan](tickets/10-define-test-plan.md): `.wayfinder/test-plan.md` — 3 axes. Axis 1 (data/correctness) automated + blocking: `pnpm typecheck` / `lint` (6 pre-existing baseline errors) / `build` / new **`pnpm check:data`** (`scripts/check-data.ts` — slug uniqueness+resolution, `generateStaticParams` parity, no remote image URLs, `/images/*` files exist, per-category coverage). Axes 2 (visual parity vs live, `playwright-cli`, 375/768/1024/1440) + 3 (responsive) are manual with a 12-row page matrix/checklist. Axis 1 currently green.
+
 - [Prototype the cart and checkout pages](tickets/08-prototype-cart-and-checkout.md): no standalone `/cart` (matches live). `CartSidebar` fleshed out — line items, qty steppers, remove, subtotal, "Proceed to Checkout" — reads/writes persisted `cart` slice. `/checkout` now a client page: delivery form + payment radios + live order summary (subtotal + flat ৳80 delivery); "Place Order" disabled on empty cart, submits to a static confirmation. New `src/components/shop/add-to-cart-button.tsx` shared. Build green.
 
 ## Not yet specified
 
-- Image handling in components: `next/image` vs plain `<img>`, static import
-  from `src/assets/images` vs `/public`, optimization/sizing, responsive
-  `srcset` (resolved in principle by ticket 04; exact per-component approach TBD).
+- Image handling: resolved by ticket 04 — `next/image` with `/images/...` string
+  paths from `public/`. Per-component `sizes` tuning still ad hoc.
 - Interactivity depth: add-to-cart + cart drawer + checkout summary now mutate
   redux-persist state (tickets 06–08); wishlist is still a visual-only shell.
 - Currency/number formatting (৳), any i18n.

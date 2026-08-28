@@ -15,12 +15,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/SoCZ51762077571.png",
+    "image": "/images/products/rose-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/SoCZ51762077571.png",
-      "https://app-area.radianbd.com/productImages/1762077571lr4fT.png",
-      "https://app-area.radianbd.com/productImages/1762077572umL7c.png",
-      "https://app-area.radianbd.com/productImages/1762077574Q6gcz.png"
+      "/images/products/rose-1-1.png",
+      "/images/products/rose-1-2.png",
+      "/images/products/rose-1-3.png",
+      "/images/products/rose-1-4.png"
     ],
     "description": "Shop this elegant red and white rose bouquet in a premium black wrap – perfect for romantic surprises, proposals, anniversaries, or birthdays. Same-day delivery available in Dhaka.",
     "content": {
@@ -157,11 +157,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/fte4G1753708480.jpg",
+    "image": "/images/products/rose-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/fte4G1753708480.jpg",
-      "https://app-area.radianbd.com/productImages/1753708481vqv4i.jpg",
-      "https://app-area.radianbd.com/productImages/1753708481cBcCy.jpg"
+      "/images/products/rose-5-1.jpg",
+      "/images/products/rose-5-2.jpg",
+      "/images/products/rose-5-3.jpg"
     ],
     "description": "Shop “Royal Crimson Bloom” – a grand 100 red rose bouquet with crystal details in black & gold wrap. Perfect for anniversary, proposal, or romantic gift. Same-day Dhaka delivery.",
     "content": {
@@ -287,11 +287,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/EF7tL1753709795.png",
+    "image": "/images/products/rose-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/EF7tL1753709795.png",
-      "https://app-area.radianbd.com/productImages/1753709795YvaY9.png",
-      "https://app-area.radianbd.com/productImages/1753709795acvfS.png"
+      "/images/products/rose-2-1.png",
+      "/images/products/rose-2-2.png",
+      "/images/products/rose-2-3.png"
     ],
     "description": "Shop “Ivory Promise” – a premium white rose bouquet with pink accents, wrapped in cone-style white paper and golden bow. Elegant gift for birthdays, congratulations, and peace gestures. Dhaka same-day delivery available.",
     "content": {
@@ -420,11 +420,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/oyePY1753715537.png",
+    "image": "/images/products/rose-3-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/oyePY1753715537.png",
-      "https://app-area.radianbd.com/productImages/17537155376EGXy.png",
-      "https://app-area.radianbd.com/productImages/17537155370MzxL.png"
+      "/images/products/rose-3-1.png",
+      "/images/products/rose-3-2.png",
+      "/images/products/rose-3-3.png"
     ],
     "description": "Shop “Blush Bloom Birthday” – a charming pink rose bouquet with baby’s breath and a birthday topper. Wrapped in golden paper, perfect for her special day. Same-day Dhaka delivery.",
     "content": {
@@ -567,11 +567,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/8wSNx1753716342.png",
+    "image": "/images/products/rose-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/8wSNx1753716342.png",
-      "https://app-area.radianbd.com/productImages/1753716342q8pJn.png",
-      "https://app-area.radianbd.com/productImages/1753716343ww7kv.png"
+      "/images/products/rose-4-1.png",
+      "/images/products/rose-4-2.png",
+      "/images/products/rose-4-3.png"
     ],
     "description": "Shop “Scarlet Garden” – a red rose box with chamomile and gypsy flowers. Elegant floral gift for love, birthday, or congratulations. Available for same-day delivery in Dhaka.",
     "content": {
@@ -698,10 +698,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/6SsBr1753716802.jpg",
+    "image": "/images/products/rose-7-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/6SsBr1753716802.jpg",
-      "https://app-area.radianbd.com/productImages/175371680285aMG.jpg"
+      "/images/products/rose-7-1.jpg",
+      "/images/products/rose-7-2.jpg"
     ],
     "description": "",
     "content": {
@@ -842,11 +842,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/u1Adv1753717035.png",
+    "image": "/images/products/rose-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/u1Adv1753717035.png",
-      "https://app-area.radianbd.com/productImages/1753717035gnFVL.png",
-      "https://app-area.radianbd.com/productImages/1753717035aVyVO.png"
+      "/images/products/rose-8-1.png",
+      "/images/products/rose-8-2.png",
+      "/images/products/rose-8-3.png"
     ],
     "description": "",
     "content": {
@@ -991,11 +991,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/sSENW1753717973.png",
+    "image": "/images/products/rose-9-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/sSENW1753717973.png",
-      "https://app-area.radianbd.com/productImages/1753717974QhZL1.png",
-      "https://app-area.radianbd.com/productImages/1753717974S5hgN.png"
+      "/images/products/rose-9-1.png",
+      "/images/products/rose-9-2.png",
+      "/images/products/rose-9-3.png"
     ],
     "description": "",
     "content": {
@@ -1147,10 +1147,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/JHqop1753718669.png",
+    "image": "/images/products/rose-10-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/JHqop1753718669.png",
-      "https://app-area.radianbd.com/productImages/1753718670O1U1O.png"
+      "/images/products/rose-10-1.png",
+      "/images/products/rose-10-2.png"
     ],
     "description": "",
     "content": {
@@ -1295,11 +1295,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/cyTud1753718839.png",
+    "image": "/images/products/rose-12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/cyTud1753718839.png",
-      "https://app-area.radianbd.com/productImages/17537188400nmX3.png",
-      "https://app-area.radianbd.com/productImages/1753718840lC1Qv.png"
+      "/images/products/rose-12-1.png",
+      "/images/products/rose-12-2.png",
+      "/images/products/rose-12-3.png"
     ],
     "description": "",
     "content": {
@@ -1443,11 +1443,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/EqbTG1753867355.png",
+    "image": "/images/products/rose-14-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/EqbTG1753867355.png",
-      "https://app-area.radianbd.com/productImages/1753867356LGdcJ.png",
-      "https://app-area.radianbd.com/productImages/1753867356I7jH9.png"
+      "/images/products/rose-14-1.png",
+      "/images/products/rose-14-2.png",
+      "/images/products/rose-14-3.png"
     ],
     "description": "Perfect for romantic surprises, birthdays, anniversaries, or even apology gifts, this vibrant arrangement delivers both elegance and emotion in one luxurious package.",
     "content": {
@@ -1601,10 +1601,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/hby8s1753868373.png",
+    "image": "/images/products/rose-15-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/hby8s1753868373.png",
-      "https://app-area.radianbd.com/productImages/1753868373PClwC.png"
+      "/images/products/rose-15-1.png",
+      "/images/products/rose-15-2.png"
     ],
     "description": "Elegant Gift for Any Occasion",
     "content": {
@@ -1756,11 +1756,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/G66lB1753872929.jpg",
+    "image": "/images/products/rose-16-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/G66lB1753872929.jpg",
-      "https://app-area.radianbd.com/productImages/175387292944uSP.jpg",
-      "https://app-area.radianbd.com/productImages/1753872929gBHHx.jpg"
+      "/images/products/rose-16-1.jpg",
+      "/images/products/rose-16-2.jpg",
+      "/images/products/rose-16-3.jpg"
     ],
     "description": "Romantic Surprise for Proposal & Anniversary",
     "content": {
@@ -1907,12 +1907,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/B417Q1753873310.jpg",
+    "image": "/images/products/rose-18-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/B417Q1753873310.jpg",
-      "https://app-area.radianbd.com/productImages/1753873310Dfruh.jpg",
-      "https://app-area.radianbd.com/productImages/1753873311ETLb8.jpg",
-      "https://app-area.radianbd.com/productImages/1753873311cvsXh.jpg"
+      "/images/products/rose-18-1.jpg",
+      "/images/products/rose-18-2.jpg",
+      "/images/products/rose-18-3.jpg",
+      "/images/products/rose-18-4.jpg"
     ],
     "description": "White Rose Graduation Bouquet",
     "content": {
@@ -2046,12 +2046,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/hy1e41753873615.jpg",
+    "image": "/images/products/rose-19-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/hy1e41753873615.jpg",
-      "https://app-area.radianbd.com/productImages/17538736152P7b6.jpg",
-      "https://app-area.radianbd.com/productImages/1753873616QWf3Q.jpg",
-      "https://app-area.radianbd.com/productImages/1753873616yfxz0.jpg"
+      "/images/products/rose-19-1.jpg",
+      "/images/products/rose-19-2.jpg",
+      "/images/products/rose-19-3.jpg",
+      "/images/products/rose-19-4.jpg"
     ],
     "description": "",
     "content": {
@@ -2191,13 +2191,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/8NmRq1753874801.jpg",
+    "image": "/images/products/rose-20-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/8NmRq1753874801.jpg",
-      "https://app-area.radianbd.com/productImages/1753874954RHVuW.jpg",
-      "https://app-area.radianbd.com/productImages/1753874955QM2QE.jpg",
-      "https://app-area.radianbd.com/productImages/1753874955Zo1U6.jpg",
-      "https://app-area.radianbd.com/productImages/1753874955wjhRN.jpg"
+      "/images/products/rose-20-1.jpg",
+      "/images/products/rose-20-2.jpg",
+      "/images/products/rose-20-3.jpg",
+      "/images/products/rose-20-4.jpg",
+      "/images/products/rose-20-5.jpg"
     ],
     "description": "“Will You Be My Girlfriend?” Heart-Shaped Rose Bouquet – Red & White Roses with Black Wrap",
     "content": {
@@ -2350,12 +2350,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Bw4Zg1753875286.jpg",
+    "image": "/images/products/rose-21-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Bw4Zg1753875286.jpg",
-      "https://app-area.radianbd.com/productImages/1753875317mTm2y.jpg",
-      "https://app-area.radianbd.com/productImages/17538753188WuMD.jpg",
-      "https://app-area.radianbd.com/productImages/1753875318iEmpB.jpg"
+      "/images/products/rose-21-1.jpg",
+      "/images/products/rose-21-2.jpg",
+      "/images/products/rose-21-3.jpg",
+      "/images/products/rose-21-4.jpg"
     ],
     "description": "Pink Rose box with Teddy Bear – Cute Gift for Her, Birthday, or Love Surprise",
     "content": {
@@ -2502,12 +2502,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/meKw61753875718.jpg",
+    "image": "/images/products/rose-22-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/meKw61753875718.jpg",
-      "https://app-area.radianbd.com/productImages/1753875718q1YeG.jpg",
-      "https://app-area.radianbd.com/productImages/1753875719ZBiSe.jpg",
-      "https://app-area.radianbd.com/productImages/1753875719wfP6X.jpg"
+      "/images/products/rose-22-1.jpg",
+      "/images/products/rose-22-2.jpg",
+      "/images/products/rose-22-3.jpg",
+      "/images/products/rose-22-4.jpg"
     ],
     "description": "Sunflower & Red Rose Heart Bouquet with Butterfly – Bright & Romantic Surprise Gift",
     "content": {
@@ -2655,13 +2655,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/GxQUo1753875989.jpg",
+    "image": "/images/products/rose-23-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/GxQUo1753875989.jpg",
-      "https://app-area.radianbd.com/productImages/1753875990uvQiC.jpg",
-      "https://app-area.radianbd.com/productImages/1753875990FQF5O.jpg",
-      "https://app-area.radianbd.com/productImages/17538759900N3tE.jpg",
-      "https://app-area.radianbd.com/productImages/1753875990CruED.jpg"
+      "/images/products/rose-23-1.jpg",
+      "/images/products/rose-23-2.jpg",
+      "/images/products/rose-23-3.jpg",
+      "/images/products/rose-23-4.jpg",
+      "/images/products/rose-23-5.jpg"
     ],
     "description": "Cute Pink Rose Bouquet with Baby Bunny Plush – Sweet Gift for Her or a Little One",
     "content": {
@@ -2814,13 +2814,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/7wtdX1753876291.jpg",
+    "image": "/images/products/rose-24-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/7wtdX1753876291.jpg",
-      "https://app-area.radianbd.com/productImages/1753876291EKFJP.jpg",
-      "https://app-area.radianbd.com/productImages/1753876291YveJU.jpg",
-      "https://app-area.radianbd.com/productImages/17538762910r6Yp.jpg",
-      "https://app-area.radianbd.com/productImages/1753876292frtNa.jpg"
+      "/images/products/rose-24-1.jpg",
+      "/images/products/rose-24-2.jpg",
+      "/images/products/rose-24-3.jpg",
+      "/images/products/rose-24-4.jpg",
+      "/images/products/rose-24-5.jpg"
     ],
     "description": "Anniversary Red Rose & Ferrero Rocher Bouquet with Butterflies – Premium Gift",
     "content": {
@@ -2978,11 +2978,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/jk6cw1753957795.jpg",
+    "image": "/images/products/dairy-milk-2-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/jk6cw1753957795.jpg",
-      "https://app-area.radianbd.com/productImages/17539577956t37m.jpg",
-      "https://app-area.radianbd.com/productImages/17539577963qrhI.jpg"
+      "/images/products/dairy-milk-2-1.jpg",
+      "/images/products/dairy-milk-2-2.jpg",
+      "/images/products/dairy-milk-2-3.jpg"
     ],
     "description": "2-Tier Dairy Milk Chocolate Tower with Yellow Bow – Sweet Gift for Celebrations & Surprises",
     "content": {
@@ -3103,11 +3103,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/old2I1753958265.jpg",
+    "image": "/images/products/mix-chocolate-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/old2I1753958265.jpg",
-      "https://app-area.radianbd.com/productImages/1753958265KwG3t.jpg",
-      "https://app-area.radianbd.com/productImages/1753958265q4Q0d.jpg"
+      "/images/products/mix-chocolate-1-1.jpg",
+      "/images/products/mix-chocolate-1-2.jpg",
+      "/images/products/mix-chocolate-1-3.jpg"
     ],
     "description": "3-Layer Chocolate Tower with KitKat, 5 Star & Dairy Milk – Ultimate Sweet Surprise Gift",
     "content": {
@@ -3237,10 +3237,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/QZg5v1753960356.jpg",
+    "image": "/images/products/dairy-milk-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/QZg5v1753960356.jpg",
-      "https://app-area.radianbd.com/productImages/17539603571eLui.jpg"
+      "/images/products/dairy-milk-3-1.jpg",
+      "/images/products/dairy-milk-3-2.jpg"
     ],
     "description": "Elegant Dairy Milk Chocolate Bouquet with White Wrap & Gypsy Flowers – Sweet Surprise Gift",
     "content": {
@@ -3368,11 +3368,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/fR8TW1754047449.png",
+    "image": "/images/products/dairy-milk-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/fR8TW1754047449.png",
-      "https://app-area.radianbd.com/productImages/1754047450mHppN.jpg",
-      "https://app-area.radianbd.com/productImages/17540474506GyS4.jpg"
+      "/images/products/dairy-milk-4-1.png",
+      "/images/products/dairy-milk-4-2.jpg",
+      "/images/products/dairy-milk-4-3.jpg"
     ],
     "description": "Birthday Dairy Milk Chocolate Bouquet with Custom Message & Elegant Blue Wrap",
     "content": {
@@ -3497,11 +3497,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/SJmzt1754047131.png",
+    "image": "/images/products/chocolate-amp-flower-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/SJmzt1754047131.png",
-      "https://app-area.radianbd.com/productImages/1754047131JWO0M.jpg",
-      "https://app-area.radianbd.com/productImages/1754047131qPK2D.jpg"
+      "/images/products/chocolate-amp-flower-1-1.png",
+      "/images/products/chocolate-amp-flower-1-2.jpg",
+      "/images/products/chocolate-amp-flower-1-3.jpg"
     ],
     "description": "Black Wrapped Birthday Bouquet with KitKat, Dairy Milk & White Chrysanthemums",
     "content": {
@@ -3637,13 +3637,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/g3IxK1760788381.png",
+    "image": "/images/products/chocolate-amp-flower-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/g3IxK1760788381.png",
-      "https://app-area.radianbd.com/productImages/1760788381PSiw5.png",
-      "https://app-area.radianbd.com/productImages/1760788382QLBQB.png",
-      "https://app-area.radianbd.com/productImages/1760788382w0UFV.png",
-      "https://app-area.radianbd.com/productImages/1760788382NPqGZ.png"
+      "/images/products/chocolate-amp-flower-2-1.png",
+      "/images/products/chocolate-amp-flower-2-2.png",
+      "/images/products/chocolate-amp-flower-2-3.png",
+      "/images/products/chocolate-amp-flower-2-4.png",
+      "/images/products/chocolate-amp-flower-2-5.png"
     ],
     "description": "Black Wrapped Birthday Bouquet with KitKat, Dairy Milk & White Chrysanthemums – Personalized Chocolate Gift",
     "content": {
@@ -3782,12 +3782,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gljX31754047891.jpg",
+    "image": "/images/products/chocolate-amp-flower-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/gljX31754047891.jpg",
-      "https://app-area.radianbd.com/productImages/1754047891zMUIl.jpg",
-      "https://app-area.radianbd.com/productImages/1754047891d6v1m.jpg",
-      "https://app-area.radianbd.com/productImages/1754047891Rh1Am.png"
+      "/images/products/chocolate-amp-flower-3-1.jpg",
+      "/images/products/chocolate-amp-flower-3-2.jpg",
+      "/images/products/chocolate-amp-flower-3-3.jpg",
+      "/images/products/chocolate-amp-flower-3-4.png"
     ],
     "description": "Red Rose & Dairy Milk Chocolate Bouquet with Pink Wrapping – Sweet Bloom Surprise",
     "content": {
@@ -3923,11 +3923,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/WIMhE1754049315.jpg",
+    "image": "/images/products/chocolate-amp-flower-4-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/WIMhE1754049315.jpg",
-      "https://app-area.radianbd.com/productImages/1754049315bIvwt.jpg",
-      "https://app-area.radianbd.com/productImages/1754049315Wq94B.jpg"
+      "/images/products/chocolate-amp-flower-4-1.jpg",
+      "/images/products/chocolate-amp-flower-4-2.jpg",
+      "/images/products/chocolate-amp-flower-4-3.jpg"
     ],
     "description": "Red Rose & Ferrero Rocher Yellow Bloom Bouquet – Romantic Chocolate Surprise",
     "content": {
@@ -4065,11 +4065,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/nMelG1780910920.png",
+    "image": "/images/products/flower-amp-chocolate-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/nMelG1780910920.png",
-      "https://app-area.radianbd.com/productImages/1780910921TEQFP.png",
-      "https://app-area.radianbd.com/productImages/1780910923qKEcA.png"
+      "/images/products/flower-amp-chocolate-1-1.png",
+      "/images/products/flower-amp-chocolate-1-2.png",
+      "/images/products/flower-amp-chocolate-1-3.png"
     ],
     "description": "Teddy, Roses & Dairy Milk Chocolate Basket – Sweet Surprise for Your Loved One",
     "content": {
@@ -4219,10 +4219,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/HODNW1754049739.png",
+    "image": "/images/products/ferrero-rocher-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/HODNW1754049739.png",
-      "https://app-area.radianbd.com/productImages/1754049739B4fmF.jpg"
+      "/images/products/ferrero-rocher-1-1.png",
+      "/images/products/ferrero-rocher-1-2.jpg"
     ],
     "description": "Elegant White Ferrero Rose Bouquet with Black & Script Wrap – Premium Chocolate Surprise",
     "content": {
@@ -4354,13 +4354,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/8K26S1754049868.jpg",
+    "image": "/images/products/ferrero-rocher-2-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/8K26S1754049868.jpg",
-      "https://app-area.radianbd.com/productImages/1754049868V0azE.jpg",
-      "https://app-area.radianbd.com/productImages/1754049868aGjFf.jpg",
-      "https://app-area.radianbd.com/productImages/17540498684v7kw.jpg",
-      "https://app-area.radianbd.com/productImages/17540498686WJpg.jpg"
+      "/images/products/ferrero-rocher-2-1.jpg",
+      "/images/products/ferrero-rocher-2-2.jpg",
+      "/images/products/ferrero-rocher-2-3.jpg",
+      "/images/products/ferrero-rocher-2-4.jpg",
+      "/images/products/ferrero-rocher-2-5.jpg"
     ],
     "description": "Rustic Ferrero Rocher Bouquet with Red Wrap & Jute Finish – Sweet Love Surprise",
     "content": {
@@ -4488,11 +4488,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/lL5xn1754051092.jpg",
+    "image": "/images/products/ferrero-rocher-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/lL5xn1754051092.jpg",
-      "https://app-area.radianbd.com/productImages/1754051092qE8ab.jpg",
-      "https://app-area.radianbd.com/productImages/1754051092uhl4X.jpg"
+      "/images/products/ferrero-rocher-3-1.jpg",
+      "/images/products/ferrero-rocher-3-2.jpg",
+      "/images/products/ferrero-rocher-3-3.jpg"
     ],
     "description": "Blush Pink Ferrero Rocher Bouquet with Golden Bow –",
     "content": {
@@ -4620,11 +4620,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/AcT7w1754051637.png",
+    "image": "/images/products/ferrero-rocher-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/AcT7w1754051637.png",
-      "https://app-area.radianbd.com/productImages/1754051638eoY5f.jpg",
-      "https://app-area.radianbd.com/productImages/1754051638xL44U.jpg"
+      "/images/products/ferrero-rocher-4-1.png",
+      "/images/products/ferrero-rocher-4-2.jpg",
+      "/images/products/ferrero-rocher-4-3.jpg"
     ],
     "description": "Whimsical Ferrero Rocher Blooms in Pastel Wrap – Elegant Chocolate Bouquet for Gifting",
     "content": {
@@ -4756,12 +4756,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Xg5xy1754051934.jpg",
+    "image": "/images/products/mix-chocolate-2-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Xg5xy1754051934.jpg",
-      "https://app-area.radianbd.com/productImages/1754051934mUxZD.jpg",
-      "https://app-area.radianbd.com/productImages/1754051934lHPxM.jpg",
-      "https://app-area.radianbd.com/productImages/17540519343j3cH.jpg"
+      "/images/products/mix-chocolate-2-1.jpg",
+      "/images/products/mix-chocolate-2-2.jpg",
+      "/images/products/mix-chocolate-2-3.jpg",
+      "/images/products/mix-chocolate-2-4.jpg"
     ],
     "description": "Blush Delight: Cadbury Chocolate Explosion in Pink Wrap",
     "content": {
@@ -4914,11 +4914,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/lVgQz1754052163.jpg",
+    "image": "/images/products/mix-chocolate-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/lVgQz1754052163.jpg",
-      "https://app-area.radianbd.com/productImages/1754052163DXMMV.jpg",
-      "https://app-area.radianbd.com/productImages/17540521633VsvC.jpg"
+      "/images/products/mix-chocolate-3-1.jpg",
+      "/images/products/mix-chocolate-3-2.jpg",
+      "/images/products/mix-chocolate-3-3.jpg"
     ],
     "description": "Colorful Chocolate Surprise Bouquet – Dairy Milk, KitKat & 5 Star Gift Hamper",
     "content": {
@@ -5067,12 +5067,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/LgLfs1754052343.jpg",
+    "image": "/images/products/ferrero-rocher-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/LgLfs1754052343.jpg",
-      "https://app-area.radianbd.com/productImages/1754052343fFmkU.jpg",
-      "https://app-area.radianbd.com/productImages/1754052343AsOMU.jpg",
-      "https://app-area.radianbd.com/productImages/1754052343rJrYj.jpg"
+      "/images/products/ferrero-rocher-5-1.jpg",
+      "/images/products/ferrero-rocher-5-2.jpg",
+      "/images/products/ferrero-rocher-5-3.jpg",
+      "/images/products/ferrero-rocher-5-4.jpg"
     ],
     "description": "Elegant Ferrero Rocher Chocolate Bouquet in Red & White Wrap – Perfect Gift of Love and Luxury",
     "content": {
@@ -5214,11 +5214,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/TXsUw1754101426.png",
+    "image": "/images/products/flower-amp-chocolate-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/TXsUw1754101426.png",
-      "https://app-area.radianbd.com/productImages/1754101426jRGpK.png",
-      "https://app-area.radianbd.com/productImages/17541014268hrb8.jpg"
+      "/images/products/flower-amp-chocolate-2-1.png",
+      "/images/products/flower-amp-chocolate-2-2.png",
+      "/images/products/flower-amp-chocolate-2-3.jpg"
     ],
     "description": "Elegant Red Rose & Dairy Milk Chocolate Bouquet for Romantic Gifting",
     "content": {
@@ -5347,11 +5347,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/IreU51754101713.png",
+    "image": "/images/products/dairy-milk-5-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/IreU51754101713.png",
-      "https://app-area.radianbd.com/productImages/1754101714aPil3.png",
-      "https://app-area.radianbd.com/productImages/1754101714dx1vF.jpg"
+      "/images/products/dairy-milk-5-1.png",
+      "/images/products/dairy-milk-5-2.png",
+      "/images/products/dairy-milk-5-3.jpg"
     ],
     "description": "Deluxe Dairy Milk Chocolate Bouquet for Sweet Gifting Moments",
     "content": {
@@ -5475,11 +5475,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/XwIFa1754101849.jpg",
+    "image": "/images/products/ferrero-rocher-6-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/XwIFa1754101849.jpg",
-      "https://app-area.radianbd.com/productImages/1754101849NW6Yn.jpg",
-      "https://app-area.radianbd.com/productImages/17541018493Za9w.jpg"
+      "/images/products/ferrero-rocher-6-1.jpg",
+      "/images/products/ferrero-rocher-6-2.jpg",
+      "/images/products/ferrero-rocher-6-3.jpg"
     ],
     "description": "Heart-Shaped Ferrero Rocher Chocolate Bouquet – Romantic Gift for Special Moments",
     "content": {
@@ -5608,11 +5608,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/tEk4E1754102209.png",
+    "image": "/images/products/flower-amp-chocolate-3-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/tEk4E1754102209.png",
-      "https://app-area.radianbd.com/productImages/1754102209atdnN.png",
-      "https://app-area.radianbd.com/productImages/1754102210MsNqC.jpg"
+      "/images/products/flower-amp-chocolate-3-1.png",
+      "/images/products/flower-amp-chocolate-3-2.png",
+      "/images/products/flower-amp-chocolate-3-3.jpg"
     ],
     "description": "Red Rose & Dairy Milk Chocolate Bouquet – Romantic Surprise Gift for Her/Him",
     "content": {
@@ -5748,12 +5748,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/jD9Vd1760790221.png",
+    "image": "/images/products/mix-chocolate-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/jD9Vd1760790221.png",
-      "https://app-area.radianbd.com/productImages/1760790221Epy3g.png",
-      "https://app-area.radianbd.com/productImages/1760790222ewrUU.png",
-      "https://app-area.radianbd.com/productImages/1760792350pznOj.png"
+      "/images/products/mix-chocolate-4-1.png",
+      "/images/products/mix-chocolate-4-2.png",
+      "/images/products/mix-chocolate-4-3.png",
+      "/images/products/mix-chocolate-4-4.png"
     ],
     "description": "I Love You More Than Chocolate Gift Bouquet – KitKat & Ferrero Delight for Special Moments",
     "content": {
@@ -5890,11 +5890,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/QzqCK1754102499.png",
+    "image": "/images/products/flower-amp-chocolate-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/QzqCK1754102499.png",
-      "https://app-area.radianbd.com/productImages/1754102499JcnaT.jpg",
-      "https://app-area.radianbd.com/productImages/1754102499mvEg7.jpg"
+      "/images/products/flower-amp-chocolate-4-1.png",
+      "/images/products/flower-amp-chocolate-4-2.jpg",
+      "/images/products/flower-amp-chocolate-4-3.jpg"
     ],
     "description": "Sweeter Than Chocolate Bouquet – Dairy Milk & KitKat Combo with White Blooms",
     "content": {
@@ -6041,10 +6041,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/jgjVZ1754102696.png",
+    "image": "/images/products/ferrero-rocher-7-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/jgjVZ1754102696.png",
-      "https://app-area.radianbd.com/productImages/1754102697MZVgN.jpg"
+      "/images/products/ferrero-rocher-7-1.png",
+      "/images/products/ferrero-rocher-7-2.jpg"
     ],
     "description": "Romantic Ferrero Rocher Bouquet – 8 Piece Chocolate Gift in Pink & Red Wrap",
     "content": {
@@ -6175,11 +6175,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/HRXUg1754102828.png",
+    "image": "/images/products/ferrero-rocher-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/HRXUg1754102828.png",
-      "https://app-area.radianbd.com/productImages/1754102829owpjI.jpg",
-      "https://app-area.radianbd.com/productImages/17541028290pczJ.jpg"
+      "/images/products/ferrero-rocher-8-1.png",
+      "/images/products/ferrero-rocher-8-2.jpg",
+      "/images/products/ferrero-rocher-8-3.jpg"
     ],
     "description": "Personalized Anniversary Chocolate Bouquet – 8 Ferrero Rocher with Custom Photo & Card",
     "content": {
@@ -6310,11 +6310,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/njpTI1754103697.jpg",
+    "image": "/images/products/dairy-milk-6-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/njpTI1754103697.jpg",
-      "https://app-area.radianbd.com/productImages/1754103697nMzy9.jpg",
-      "https://app-area.radianbd.com/productImages/1754103697OdR02.jpg"
+      "/images/products/dairy-milk-6-1.jpg",
+      "/images/products/dairy-milk-6-2.jpg",
+      "/images/products/dairy-milk-6-3.jpg"
     ],
     "description": "3-Tier Dairy Milk Chocolate Cake – Perfect Gift for Chocolate Lovers",
     "content": {
@@ -6446,11 +6446,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Z8rmC1754103832.jpg",
+    "image": "/images/products/ferrero-rocher-9-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Z8rmC1754103832.jpg",
-      "https://app-area.radianbd.com/productImages/1754103832X0ulT.jpg",
-      "https://app-area.radianbd.com/productImages/1754103833gzNva.jpg"
+      "/images/products/ferrero-rocher-9-1.jpg",
+      "/images/products/ferrero-rocher-9-2.jpg",
+      "/images/products/ferrero-rocher-9-3.jpg"
     ],
     "description": "Luxury Ferrero Rocher Chocolate Bouquet – Wrapped in Soft Pink Elegance",
     "content": {
@@ -6584,12 +6584,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/r9WDp1754103931.jpg",
+    "image": "/images/products/flower-amp-chocolate-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/r9WDp1754103931.jpg",
-      "https://app-area.radianbd.com/productImages/1754103931hu9tw.jpg",
-      "https://app-area.radianbd.com/productImages/1754103931wW8Ti.jpg",
-      "https://app-area.radianbd.com/productImages/17541039310wtcu.jpg"
+      "/images/products/flower-amp-chocolate-5-1.jpg",
+      "/images/products/flower-amp-chocolate-5-2.jpg",
+      "/images/products/flower-amp-chocolate-5-3.jpg",
+      "/images/products/flower-amp-chocolate-5-4.jpg"
     ],
     "description": "Luxury Mixed Flower & Ferrero Rocher Chocolate Basket – Perfect Gift for Every Occasion",
     "content": {
@@ -6732,11 +6732,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/7XTMW1754104098.jpg",
+    "image": "/images/products/flower-amp-chocolate-6-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/7XTMW1754104098.jpg",
-      "https://app-area.radianbd.com/productImages/1754104098rQDU3.jpg",
-      "https://app-area.radianbd.com/productImages/1754104098AVE72.jpg"
+      "/images/products/flower-amp-chocolate-6-1.jpg",
+      "/images/products/flower-amp-chocolate-6-2.jpg",
+      "/images/products/flower-amp-chocolate-6-3.jpg"
     ],
     "description": "Red Roses & KitKat Chocolate Bouquet – Sweet Surprise for Your Loved One",
     "content": {
@@ -6870,11 +6870,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/VA36Q1754104185.jpg",
+    "image": "/images/products/flower-amp-chocolate-7-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/VA36Q1754104185.jpg",
-      "https://app-area.radianbd.com/productImages/1754104185WLmrk.jpg",
-      "https://app-area.radianbd.com/productImages/1754104186LSEQx.jpg"
+      "/images/products/flower-amp-chocolate-7-1.jpg",
+      "/images/products/flower-amp-chocolate-7-2.jpg",
+      "/images/products/flower-amp-chocolate-7-3.jpg"
     ],
     "description": "Red Roses & Dairy Milk Chocolate Bouquet – Perfect Gift for Love & Celebrations",
     "content": {
@@ -7016,11 +7016,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/9riDo1754104604.png",
+    "image": "/images/products/flower-amp-chocolate-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/9riDo1754104604.png",
-      "https://app-area.radianbd.com/productImages/1754104605R5eDi.jpg",
-      "https://app-area.radianbd.com/productImages/1754104605M3FzO.jpg"
+      "/images/products/flower-amp-chocolate-8-1.png",
+      "/images/products/flower-amp-chocolate-8-2.jpg",
+      "/images/products/flower-amp-chocolate-8-3.jpg"
     ],
     "description": "Red Rose & KitKat Chocolate Bouquet – Sweet Love Gift for Every Occasion",
     "content": {
@@ -7160,11 +7160,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/uZLJj1754104978.jpg",
+    "image": "/images/products/ferrero-rocher-10-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/uZLJj1754104978.jpg",
-      "https://app-area.radianbd.com/productImages/1754104978jehyk.jpg",
-      "https://app-area.radianbd.com/productImages/1754104978GC6f5.jpg"
+      "/images/products/ferrero-rocher-10-1.jpg",
+      "/images/products/ferrero-rocher-10-2.jpg",
+      "/images/products/ferrero-rocher-10-3.jpg"
     ],
     "description": "Luxury Ferrero Rocher & Red Gypsophila Bouquet – Elegant Chocolate Gift",
     "content": {
@@ -7300,11 +7300,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/H0eI71754105371.jpg",
+    "image": "/images/products/kitkat-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/H0eI71754105371.jpg",
-      "https://app-area.radianbd.com/productImages/1754105371Znlpj.jpg",
-      "https://app-area.radianbd.com/productImages/1754105371wTCfK.jpg"
+      "/images/products/kitkat-1-1.jpg",
+      "/images/products/kitkat-1-2.jpg",
+      "/images/products/kitkat-1-3.jpg"
     ],
     "description": "KitKat Chocolate Gift Box with Red Ribbon – Sweet Surprise for Every Occasion",
     "content": {
@@ -7433,11 +7433,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/86Ltv1754105627.png",
+    "image": "/images/products/ferrero-rocher-11-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/86Ltv1754105627.png",
-      "https://app-area.radianbd.com/productImages/17541056286rrIs.png",
-      "https://app-area.radianbd.com/productImages/1754105628Dp8yv.jpg"
+      "/images/products/ferrero-rocher-11-1.png",
+      "/images/products/ferrero-rocher-11-2.png",
+      "/images/products/ferrero-rocher-11-3.jpg"
     ],
     "description": "Be Your Own Wonder Woman – Ferrero Rocher Chocolate Bouquet in Pink Wrap",
     "content": {
@@ -7572,11 +7572,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/QXKaU1754105939.png",
+    "image": "/images/products/mix-chocolate-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/QXKaU1754105939.png",
-      "https://app-area.radianbd.com/productImages/1754105939R3UqR.png",
-      "https://app-area.radianbd.com/productImages/1754105940meTTo.jpg"
+      "/images/products/mix-chocolate-6-1.png",
+      "/images/products/mix-chocolate-6-2.png",
+      "/images/products/mix-chocolate-6-3.jpg"
     ],
     "description": "Personalized Pink Chocolate Bouquet with Ferrero Rocher & Dairy Milk Silk – Perfect Gift for Her",
     "content": {
@@ -7726,11 +7726,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/UySlA1754106467.jpg",
+    "image": "/images/products/flower-amp-chocolate-9-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/UySlA1754106467.jpg",
-      "https://app-area.radianbd.com/productImages/1754106467V3mhS.jpg",
-      "https://app-area.radianbd.com/productImages/1754106467ZO0Fb.jpg"
+      "/images/products/flower-amp-chocolate-9-1.jpg",
+      "/images/products/flower-amp-chocolate-9-2.jpg",
+      "/images/products/flower-amp-chocolate-9-3.jpg"
     ],
     "description": "Bright Yellow Roses & Ferrero Rocher Chocolate Bouquet – Elegant Gift for Birthday, Anniversary & Love",
     "content": {
@@ -7873,11 +7873,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/hYI5y1754106867.jpg",
+    "image": "/images/products/chocolate-amp-flower-10-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/hYI5y1754106867.jpg",
-      "https://app-area.radianbd.com/productImages/1754106867PdhQ7.jpg",
-      "https://app-area.radianbd.com/productImages/1754106867wnEzB.jpg"
+      "/images/products/chocolate-amp-flower-10-1.jpg",
+      "/images/products/chocolate-amp-flower-10-2.jpg",
+      "/images/products/chocolate-amp-flower-10-3.jpg"
     ],
     "description": "Romantic Red Roses & Ferrero Rocher Chocolate Bouquet – Perfect for Love, Birthday & Anniversary Gifts",
     "content": {
@@ -8011,12 +8011,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/cOhHZ1754107071.jpeg",
+    "image": "/images/products/dairy-milk-7-1.jpeg",
     "images": [
-      "https://app-area.radianbd.com/productImages/cOhHZ1754107071.jpeg",
-      "https://app-area.radianbd.com/productImages/1754107071drKEF.jpg",
-      "https://app-area.radianbd.com/productImages/1754107071puxIy.jpg",
-      "https://app-area.radianbd.com/productImages/1754107071bh2mW.jpg"
+      "/images/products/dairy-milk-7-1.jpeg",
+      "/images/products/dairy-milk-7-2.jpg",
+      "/images/products/dairy-milk-7-3.jpg",
+      "/images/products/dairy-milk-7-4.jpg"
     ],
     "description": "Cadbury Dairy Milk Chocolate Bouquet – Sweet Gift for Birthdays, Celebrations & Surprises",
     "content": {
@@ -8156,12 +8156,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/9qyjm1754107175.jpg",
+    "image": "/images/products/flower-amp-chocolate-10-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/9qyjm1754107175.jpg",
-      "https://app-area.radianbd.com/productImages/17541071761vwfg.jpg",
-      "https://app-area.radianbd.com/productImages/1754107176IBaeL.jpg",
-      "https://app-area.radianbd.com/productImages/17541071766QLba.jpg"
+      "/images/products/flower-amp-chocolate-10-1.jpg",
+      "/images/products/flower-amp-chocolate-10-2.jpg",
+      "/images/products/flower-amp-chocolate-10-3.jpg",
+      "/images/products/flower-amp-chocolate-10-4.jpg"
     ],
     "description": "Ferrero Rocher & Red Rose Bouquet – Elegant Chocolate & Flower Gift for Any Occasion",
     "content": {
@@ -8300,11 +8300,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Ep0YI1754108112.jpg",
+    "image": "/images/products/chocolates-amp-teddy-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Ep0YI1754108112.jpg",
-      "https://app-area.radianbd.com/productImages/1754108112RAof6.jpg",
-      "https://app-area.radianbd.com/productImages/17541081135f875.jpg"
+      "/images/products/chocolates-amp-teddy-1-1.jpg",
+      "/images/products/chocolates-amp-teddy-1-2.jpg",
+      "/images/products/chocolates-amp-teddy-1-3.jpg"
     ],
     "description": "Teddy & Dairy Milk Chocolate Bouquet – Cute Gift Combo for Birthdays, Love & Surprises",
     "content": {
@@ -8455,12 +8455,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/01e7s1754108309.jpg",
+    "image": "/images/products/flower-amp-chocolate-11-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/01e7s1754108309.jpg",
-      "https://app-area.radianbd.com/productImages/1754108310sRfmM.jpg",
-      "https://app-area.radianbd.com/productImages/17541083105lWeP.jpg",
-      "https://app-area.radianbd.com/productImages/1754108310JzRyx.jpg"
+      "/images/products/flower-amp-chocolate-11-1.jpg",
+      "/images/products/flower-amp-chocolate-11-2.jpg",
+      "/images/products/flower-amp-chocolate-11-3.jpg",
+      "/images/products/flower-amp-chocolate-11-4.jpg"
     ],
     "description": "Red Roses & Ferrero Rocher Chocolate Bouquet – Romantic Gift for Love, Birthday & Anniversary",
     "content": {
@@ -8619,13 +8619,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/8OGXD1769863819.png",
+    "image": "/images/products/ferrero-rocher-12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/8OGXD1769863819.png",
-      "https://app-area.radianbd.com/productImages/1769863819Zh3pr.png",
-      "https://app-area.radianbd.com/productImages/1769863821Ba5kR.png",
-      "https://app-area.radianbd.com/productImages/1769863822NEABP.png",
-      "https://app-area.radianbd.com/productImages/17698638237m5kg.png"
+      "/images/products/ferrero-rocher-12-1.png",
+      "/images/products/ferrero-rocher-12-2.png",
+      "/images/products/ferrero-rocher-12-3.png",
+      "/images/products/ferrero-rocher-12-4.png",
+      "/images/products/ferrero-rocher-12-5.png"
     ],
     "description": "Premium Ferrero Rocher Chocolate Bouquet – Golden Delight Gift for Celebrations & Love",
     "content": {
@@ -8768,11 +8768,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/yAAKT1760173374.png",
+    "image": "/images/products/flower-amp-chocolate-12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/yAAKT1760173374.png",
-      "https://app-area.radianbd.com/productImages/1760173374plsxY.png",
-      "https://app-area.radianbd.com/productImages/17601733751qu8r.png"
+      "/images/products/flower-amp-chocolate-12-1.png",
+      "/images/products/flower-amp-chocolate-12-2.png",
+      "/images/products/flower-amp-chocolate-12-3.png"
     ],
     "description": "Pink Chocolate & Rose Bouquet – Dairy Milk & Red Roses Gift for Her",
     "content": {
@@ -8926,12 +8926,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/f4Xai1754108959.jpg",
+    "image": "/images/products/flower-amp-chocolate-13-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/f4Xai1754108959.jpg",
-      "https://app-area.radianbd.com/productImages/1754108959PFpj8.jpg",
-      "https://app-area.radianbd.com/productImages/1754108960qKHbZ.jpg",
-      "https://app-area.radianbd.com/productImages/1754108960e8oFq.jpg"
+      "/images/products/flower-amp-chocolate-13-1.jpg",
+      "/images/products/flower-amp-chocolate-13-2.jpg",
+      "/images/products/flower-amp-chocolate-13-3.jpg",
+      "/images/products/flower-amp-chocolate-13-4.jpg"
     ],
     "description": "Pink Chocolate & Rose Bouquet – Dairy Milk & Red Roses Gift for Her",
     "content": {
@@ -9077,11 +9077,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/pF6Wf1754109217.jpg",
+    "image": "/images/products/flower-amp-chocolate-14-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/pF6Wf1754109217.jpg",
-      "https://app-area.radianbd.com/productImages/1754109217yIaNQ.jpg",
-      "https://app-area.radianbd.com/productImages/1754109217IgmYE.jpg"
+      "/images/products/flower-amp-chocolate-14-1.jpg",
+      "/images/products/flower-amp-chocolate-14-2.jpg",
+      "/images/products/flower-amp-chocolate-14-3.jpg"
     ],
     "description": "Red Roses & Dairy Milk Chocolate Bouquet – Sweet Romantic Gift Combo",
     "content": {
@@ -9227,11 +9227,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/MKVwE1754109406.jpg",
+    "image": "/images/products/ferrero-rocher-13-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/MKVwE1754109406.jpg",
-      "https://app-area.radianbd.com/productImages/1754109406UByYj.jpg",
-      "https://app-area.radianbd.com/productImages/1754109406u5KlR.png"
+      "/images/products/ferrero-rocher-13-1.jpg",
+      "/images/products/ferrero-rocher-13-2.jpg",
+      "/images/products/ferrero-rocher-13-3.png"
     ],
     "description": "Deluxe Ferrero Rocher Chocolate Bouquet – Elegant Sweet Gift for Special Moments",
     "content": {
@@ -9373,11 +9373,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/XWmeZ1754109781.png",
+    "image": "/images/products/flower-amp-chocolate-15-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/XWmeZ1754109781.png",
-      "https://app-area.radianbd.com/productImages/1754109781IfgRq.png",
-      "https://app-area.radianbd.com/productImages/1754109782yiY6O.jpg"
+      "/images/products/flower-amp-chocolate-15-1.png",
+      "/images/products/flower-amp-chocolate-15-2.png",
+      "/images/products/flower-amp-chocolate-15-3.jpg"
     ],
     "description": "Chocolate & Red Rose Bouquet – Dairy Milk & KitKat Gift for Romantic Occasions",
     "content": {
@@ -9524,11 +9524,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Bo7l61754199996.jpg",
+    "image": "/images/products/carnation-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Bo7l61754199996.jpg",
-      "https://app-area.radianbd.com/productImages/1754199996yPogL.jpg",
-      "https://app-area.radianbd.com/productImages/1754199996HVdXG.jpg"
+      "/images/products/carnation-1-1.jpg",
+      "/images/products/carnation-1-2.jpg",
+      "/images/products/carnation-1-3.jpg"
     ],
     "description": "",
     "content": {
@@ -9650,11 +9650,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Nioug1754200239.jpeg",
+    "image": "/images/products/carnation-2-1.jpeg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Nioug1754200239.jpeg",
-      "https://app-area.radianbd.com/productImages/1754200239Z2ubE.jpg",
-      "https://app-area.radianbd.com/productImages/1754200240BT4X6.jpg"
+      "/images/products/carnation-2-1.jpeg",
+      "/images/products/carnation-2-2.jpg",
+      "/images/products/carnation-2-3.jpg"
     ],
     "description": "Elegant Pink Carnation Bouquet – Wrapped in White & Hot Pink Paper with Satin Bow",
     "content": {
@@ -9780,11 +9780,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Jxqyc1754200788.jpg",
+    "image": "/images/products/carnation-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Jxqyc1754200788.jpg",
-      "https://app-area.radianbd.com/productImages/1754200789aAhsK.jpg",
-      "https://app-area.radianbd.com/productImages/1754200789GPbRD.jpg"
+      "/images/products/carnation-3-1.jpg",
+      "/images/products/carnation-3-2.jpg",
+      "/images/products/carnation-3-3.jpg"
     ],
     "description": "Red Carnation Bouquet – Wrapped in Ivory and Scarlet Paper with Satin Ribbon",
     "content": {
@@ -9917,11 +9917,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/F25kP1754200945.jpg",
+    "image": "/images/products/carnation-4-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/F25kP1754200945.jpg",
-      "https://app-area.radianbd.com/productImages/1754200945w1HNW.jpg",
-      "https://app-area.radianbd.com/productImages/17542009465ZSgO.jpg"
+      "/images/products/carnation-4-1.jpg",
+      "/images/products/carnation-4-2.jpg",
+      "/images/products/carnation-4-3.jpg"
     ],
     "description": "Red Carnation Bouquet – Wrapped in Ivory and Scarlet Paper with Satin Ribbon",
     "content": {
@@ -10063,11 +10063,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Tnw1V1754201226.jpg",
+    "image": "/images/products/carnation-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Tnw1V1754201226.jpg",
-      "https://app-area.radianbd.com/productImages/1754201226UMNM3.jpg",
-      "https://app-area.radianbd.com/productImages/1754201227giaUg.jpg"
+      "/images/products/carnation-5-1.jpg",
+      "/images/products/carnation-5-2.jpg",
+      "/images/products/carnation-5-3.jpg"
     ],
     "description": "Red Carnation Bouquet – Wrapped in Ivory and Scarlet Paper with Satin Ribbon",
     "content": {
@@ -10210,11 +10210,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/zxRbP1754202060.jpg",
+    "image": "/images/products/gerbera-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/zxRbP1754202060.jpg",
-      "https://app-area.radianbd.com/productImages/17542020602ujRR.jpg",
-      "https://app-area.radianbd.com/productImages/1754202060SfrQV.jpg"
+      "/images/products/gerbera-1-1.jpg",
+      "/images/products/gerbera-1-2.jpg",
+      "/images/products/gerbera-1-3.jpg"
     ],
     "description": "Bright Yellow Gerbera Bouquet – Wrapped in Radian Red for Joyful Moments",
     "content": {
@@ -10345,11 +10345,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/0NwT91754202177.jpg",
+    "image": "/images/products/gerbera-2-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/0NwT91754202177.jpg",
-      "https://app-area.radianbd.com/productImages/1754202177auD3n.jpg",
-      "https://app-area.radianbd.com/productImages/1754202178SOzJe.jpg"
+      "/images/products/gerbera-2-1.jpg",
+      "/images/products/gerbera-2-2.jpg",
+      "/images/products/gerbera-2-3.jpg"
     ],
     "description": "Colorful Gerbera Flower Bunch – Handheld Charm for Everyday Gifting",
     "content": {
@@ -10471,11 +10471,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/yf6SX1754202283.jpg",
+    "image": "/images/products/gerbera-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/yf6SX1754202283.jpg",
-      "https://app-area.radianbd.com/productImages/1754202283n1rgZ.jpg",
-      "https://app-area.radianbd.com/productImages/1754202283Zxs36.jpg"
+      "/images/products/gerbera-3-1.jpg",
+      "/images/products/gerbera-3-2.jpg",
+      "/images/products/gerbera-3-3.jpg"
     ],
     "description": "Colorful Gerbera Flower Bunch – Handheld Charm for Everyday Gifting",
     "content": {
@@ -10606,10 +10606,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gRMPi1754202613.jpg",
+    "image": "/images/products/gerbera-4-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/gRMPi1754202613.jpg",
-      "https://app-area.radianbd.com/productImages/1754202613fUBcz.jpg"
+      "/images/products/gerbera-4-1.jpg",
+      "/images/products/gerbera-4-2.jpg"
     ],
     "description": "Charming Red Gerbera Flower Bouquet – Hand-Tied in Blue Wrap for Special Occasions",
     "content": {
@@ -10740,12 +10740,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/xiXO11754203086.jpg",
+    "image": "/images/products/gerbera-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/xiXO11754203086.jpg",
-      "https://app-area.radianbd.com/productImages/1754203086w7W92.jpg",
-      "https://app-area.radianbd.com/productImages/1754203086TbdCF.jpg",
-      "https://app-area.radianbd.com/productImages/1754203086SrZVs.jpg"
+      "/images/products/gerbera-5-1.jpg",
+      "/images/products/gerbera-5-2.jpg",
+      "/images/products/gerbera-5-3.jpg",
+      "/images/products/gerbera-5-4.jpg"
     ],
     "description": "Charming Red Gerbera Flower Bouquet – Hand-Tied in Blue Wrap for Special Occasions",
     "content": {
@@ -10881,11 +10881,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Q4U7t1754203216.jpg",
+    "image": "/images/products/gerbera-6-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/Q4U7t1754203216.jpg",
-      "https://app-area.radianbd.com/productImages/1754203217A6hyO.jpg",
-      "https://app-area.radianbd.com/productImages/175420321750SOM.jpg"
+      "/images/products/gerbera-6-1.jpg",
+      "/images/products/gerbera-6-2.jpg",
+      "/images/products/gerbera-6-3.jpg"
     ],
     "description": "Elegant Pink Gerbera Flower Bouquet",
     "content": {
@@ -11020,11 +11020,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/U1BLq1754203518.jpg",
+    "image": "/images/products/lily-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/U1BLq1754203518.jpg",
-      "https://app-area.radianbd.com/productImages/17542035197wKls.jpg",
-      "https://app-area.radianbd.com/productImages/1754203519QjBH3.jpg"
+      "/images/products/lily-1-1.jpg",
+      "/images/products/lily-1-2.jpg",
+      "/images/products/lily-1-3.jpg"
     ],
     "description": "Fresh Pink Lily Bouquet – Elegant Surprise for Special Occasions",
     "content": {
@@ -11154,11 +11154,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/AIIzI1754204060.jpg",
+    "image": "/images/products/lily-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/AIIzI1754204060.jpg",
-      "https://app-area.radianbd.com/productImages/1754204060FZirV.jpg",
-      "https://app-area.radianbd.com/productImages/1754204060YB9Od.jpg"
+      "/images/products/lily-3-1.jpg",
+      "/images/products/lily-3-2.jpg",
+      "/images/products/lily-3-3.jpg"
     ],
     "description": "Charming Pink Lily Bouquet – Elegant Floral Gift for Love & Celebration",
     "content": {
@@ -11289,11 +11289,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/CwHfQ1754204761.jpg",
+    "image": "/images/products/lily-4-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/CwHfQ1754204761.jpg",
-      "https://app-area.radianbd.com/productImages/1754204761S885B.jpg",
-      "https://app-area.radianbd.com/productImages/1754204762TLjiR.jpg"
+      "/images/products/lily-4-1.jpg",
+      "/images/products/lily-4-2.jpg",
+      "/images/products/lily-4-3.jpg"
     ],
     "description": "Premium Pink Lily Bouquet – Perfect Gift for Love, Grace & Celebration",
     "content": {
@@ -11424,11 +11424,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/8Fc2b1754204976.jpg",
+    "image": "/images/products/lily-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/8Fc2b1754204976.jpg",
-      "https://app-area.radianbd.com/productImages/17542049760Ijla.jpg",
-      "https://app-area.radianbd.com/productImages/17542049761VX3V.jpg"
+      "/images/products/lily-5-1.jpg",
+      "/images/products/lily-5-2.jpg",
+      "/images/products/lily-5-3.jpg"
     ],
     "description": "Charming Pink Lily & Carnation Bouquet – Wrapped with Natural Warmth",
     "content": {
@@ -11563,11 +11563,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/2hfKM1754208128.jpeg",
+    "image": "/images/products/lily-6-1.jpeg",
     "images": [
-      "https://app-area.radianbd.com/productImages/2hfKM1754208128.jpeg",
-      "https://app-area.radianbd.com/productImages/1754208128lTmTe.jpg",
-      "https://app-area.radianbd.com/productImages/1754208128rR8Qu.png"
+      "/images/products/lily-6-1.jpeg",
+      "/images/products/lily-6-2.jpg",
+      "/images/products/lily-6-3.png"
     ],
     "description": "Pure Elegance White Lily Bouquet – Classic Flower Gift for Any Occasion",
     "content": {
@@ -11705,11 +11705,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/9xk2V1754208360.jpg",
+    "image": "/images/products/lily-8-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/9xk2V1754208360.jpg",
-      "https://app-area.radianbd.com/productImages/1754208360vy0U4.jpg",
-      "https://app-area.radianbd.com/productImages/1754208360clK3m.jpg"
+      "/images/products/lily-8-1.jpg",
+      "/images/products/lily-8-2.jpg",
+      "/images/products/lily-8-3.jpg"
     ],
     "description": "Elegant Mixed Lily Bouquet – Pink, Orange & White Blooms for Joyful Moments",
     "content": {
@@ -11831,11 +11831,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gMutM1754208501.jpg",
+    "image": "/images/products/lily-9-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/gMutM1754208501.jpg",
-      "https://app-area.radianbd.com/productImages/1754208502qCyYg.jpg",
-      "https://app-area.radianbd.com/productImages/1754208502SODIw.jpg"
+      "/images/products/lily-9-1.jpg",
+      "/images/products/lily-9-2.jpg",
+      "/images/products/lily-9-3.jpg"
     ],
     "description": "Elegant Mixed Lily Bouquet – Pink, Orange & White Blooms for Joyful Moments",
     "content": {
@@ -11967,11 +11967,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/3QCyX1754208784.jpg",
+    "image": "/images/products/orchid-1-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/3QCyX1754208784.jpg",
-      "https://app-area.radianbd.com/productImages/1754208784LlCMm.jpg",
-      "https://app-area.radianbd.com/productImages/1754208784FDcwL.jpg"
+      "/images/products/orchid-1-1.jpg",
+      "/images/products/orchid-1-2.jpg",
+      "/images/products/orchid-1-3.jpg"
     ],
     "description": "Vibrant Purple Orchid Bouquet – Wrapped in Sunshine Yellow with White Bow",
     "content": {
@@ -12102,12 +12102,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/CBu3v1754209046.jpg",
+    "image": "/images/products/orchid-2-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/CBu3v1754209046.jpg",
-      "https://app-area.radianbd.com/productImages/1754209046fKVlW.jpg",
-      "https://app-area.radianbd.com/productImages/1754209046r40Sx.jpg",
-      "https://app-area.radianbd.com/productImages/1754209047Qyt4p.jpg"
+      "/images/products/orchid-2-1.jpg",
+      "/images/products/orchid-2-2.jpg",
+      "/images/products/orchid-2-3.jpg",
+      "/images/products/orchid-2-4.jpg"
     ],
     "description": "Vibrant Purple Orchid Bouquet – Wrapped in Sunshine Yellow with White Bow",
     "content": {
@@ -12239,11 +12239,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/8qML31754209168.jpg",
+    "image": "/images/products/orchid-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/8qML31754209168.jpg",
-      "https://app-area.radianbd.com/productImages/17542091683PtoV.jpg",
-      "https://app-area.radianbd.com/productImages/1754209169nZwi8.jpg"
+      "/images/products/orchid-3-1.jpg",
+      "/images/products/orchid-3-2.jpg",
+      "/images/products/orchid-3-3.jpg"
     ],
     "description": "Elegant Pink Orchid Bouquet – Wrapped in Soft Blush Charm",
     "content": {
@@ -12374,10 +12374,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gVxSc1754210489.jpg",
+    "image": "/images/products/orchid-4-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/gVxSc1754210489.jpg",
-      "https://app-area.radianbd.com/productImages/1754210489Zqyeb.jpg"
+      "/images/products/orchid-4-1.jpg",
+      "/images/products/orchid-4-2.jpg"
     ],
     "description": "Elegant Pink Orchid Bouquet – Wrapped in Soft Blush Charm",
     "content": {
@@ -12508,11 +12508,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/5xsnN1754210659.jpg",
+    "image": "/images/products/orchid-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/5xsnN1754210659.jpg",
-      "https://app-area.radianbd.com/productImages/1754210659YbqDi.jpg",
-      "https://app-area.radianbd.com/productImages/1754210659KA1wR.jpg"
+      "/images/products/orchid-5-1.jpg",
+      "/images/products/orchid-5-2.jpg",
+      "/images/products/orchid-5-3.jpg"
     ],
     "description": "Elegant Blue Orchid Bouquet with Sky-Blue Wrap",
     "content": {
@@ -12642,10 +12642,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/QgLGw1754400589.webp",
+    "image": "/images/products/balloons-amp-chocolates-8-1.webp",
     "images": [
-      "https://app-area.radianbd.com/productImages/QgLGw1754400589.webp",
-      "https://app-area.radianbd.com/productImages/17544005181bkTY.webp"
+      "/images/products/balloons-amp-chocolates-8-1.webp",
+      "/images/products/balloons-amp-chocolates-8-2.webp"
     ],
     "description": "Luxury Birthday Surprise Box for Husband – Balloon, Ferrero Rocher & Chocolate Gift Arrangement",
     "content": {
@@ -12784,11 +12784,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/PUnwa1760256820.png",
+    "image": "/images/products/balloons-amp-chocolates-7-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/PUnwa1760256820.png",
-      "https://app-area.radianbd.com/productImages/1760256820TGDPg.png",
-      "https://app-area.radianbd.com/productImages/1760256820Oa123.png"
+      "/images/products/balloons-amp-chocolates-7-1.png",
+      "/images/products/balloons-amp-chocolates-7-2.png",
+      "/images/products/balloons-amp-chocolates-7-3.png"
     ],
     "description": "Luxury Birthday Surprise Box for Husband – Balloon, Ferrero Rocher & Chocolate Gift Arrangement",
     "content": {
@@ -12930,12 +12930,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/A6TMr1781531767.png",
+    "image": "/images/products/balloons-amp-chocolates-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/A6TMr1781531767.png",
-      "https://app-area.radianbd.com/productImages/17815317684ZAZh.png",
-      "https://app-area.radianbd.com/productImages/1781531769mJWux.png",
-      "https://app-area.radianbd.com/productImages/1781531770Hn5cP.png"
+      "/images/products/balloons-amp-chocolates-6-1.png",
+      "/images/products/balloons-amp-chocolates-6-2.png",
+      "/images/products/balloons-amp-chocolates-6-3.png",
+      "/images/products/balloons-amp-chocolates-6-4.png"
     ],
     "description": "Luxury Birthday Surprise Box for Husband – Balloon, Ferrero Rocher & Chocolate Gift Arrangement",
     "content": {
@@ -13067,10 +13067,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/j369c1754402266.jpg",
+    "image": "/images/products/balloons-amp-chocolates-5-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/j369c1754402266.jpg",
-      "https://app-area.radianbd.com/productImages/1754402266q7GIb.jpg"
+      "/images/products/balloons-amp-chocolates-5-1.jpg",
+      "/images/products/balloons-amp-chocolates-5-2.jpg"
     ],
     "description": "Romantic Pink Balloon Box with Ferrero Chocolates – Custom Birthday Gift for Her",
     "content": {
@@ -13202,11 +13202,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/mU2gC1754402338.jpg",
+    "image": "/images/products/balloon-amp-flower-05-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/mU2gC1754402338.jpg",
-      "https://app-area.radianbd.com/productImages/1754402338QbLGf.jpg",
-      "https://app-area.radianbd.com/productImages/17544023385QqQJ.jpg"
+      "/images/products/balloon-amp-flower-05-1.jpg",
+      "/images/products/balloon-amp-flower-05-2.jpg",
+      "/images/products/balloon-amp-flower-05-3.jpg"
     ],
     "description": "Romantic Pink Balloon Box with Ferrero Chocolates – Custom Birthday Gift for Her",
     "content": {
@@ -13334,10 +13334,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/R9bpy1754402456.jpg",
+    "image": "/images/products/balloons-amp-chocolates-4-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/R9bpy1754402456.jpg",
-      "https://app-area.radianbd.com/productImages/17544024567mDr3.jpg"
+      "/images/products/balloons-amp-chocolates-4-1.jpg",
+      "/images/products/balloons-amp-chocolates-4-2.jpg"
     ],
     "description": "Personalized Birthday Balloon Gift Box – Pink & Purple Bubble Balloon with Chocolates",
     "content": {
@@ -13469,11 +13469,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/wLaR31754402609.jpg",
+    "image": "/images/products/balloons-amp-chocolates-3-1.jpg",
     "images": [
-      "https://app-area.radianbd.com/productImages/wLaR31754402609.jpg",
-      "https://app-area.radianbd.com/productImages/1754402609yDsWr.jpg",
-      "https://app-area.radianbd.com/productImages/1754402610yc2pp.jpg"
+      "/images/products/balloons-amp-chocolates-3-1.jpg",
+      "/images/products/balloons-amp-chocolates-3-2.jpg",
+      "/images/products/balloons-amp-chocolates-3-3.jpg"
     ],
     "description": "Custom Pink Birthday Balloon Box with Ferrero Chocolates – Personalized Gift for Her",
     "content": {
@@ -13604,10 +13604,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Ji1vo1754402726.webp",
+    "image": "/images/products/balloons-amp-chocolates-2-1.webp",
     "images": [
-      "https://app-area.radianbd.com/productImages/Ji1vo1754402726.webp",
-      "https://app-area.radianbd.com/productImages/1754402726kVpjP.jpg"
+      "/images/products/balloons-amp-chocolates-2-1.webp",
+      "/images/products/balloons-amp-chocolates-2-2.jpg"
     ],
     "description": "Elegant Anniversary Chocolate Box with Balloon – Ferrero Rocher & Baby’s Breath Gift Arrangement",
     "content": {
@@ -13754,10 +13754,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/4Gehd1754403014.png",
+    "image": "/images/products/balloon-chocolate-amp-flower-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/4Gehd1754403014.png",
-      "https://app-area.radianbd.com/productImages/1754403015k3ra2.png"
+      "/images/products/balloon-chocolate-amp-flower-6-1.png",
+      "/images/products/balloon-chocolate-amp-flower-6-2.png"
     ],
     "description": "Luxury Surprise Gift Box with Balloon and Ferrero Rocher – Romantic Custom Arrangement for Special Occasions",
     "content": {
@@ -13892,11 +13892,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/GPIXA1754403855.png",
+    "image": "/images/products/balloon-12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/GPIXA1754403855.png",
-      "https://app-area.radianbd.com/productImages/1754403856ZiAQD.png",
-      "https://app-area.radianbd.com/productImages/1754403857zTHby.png"
+      "/images/products/balloon-12-1.png",
+      "/images/products/balloon-12-2.png",
+      "/images/products/balloon-12-3.png"
     ],
     "description": "Elegant Birthday Balloon Gift Box with White Roses – Custom Name & Age",
     "content": {
@@ -14031,11 +14031,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/XMhfy1754404044.png",
+    "image": "/images/products/balloon-amp-flower-04-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/XMhfy1754404044.png",
-      "https://app-area.radianbd.com/productImages/175440404459EoW.png",
-      "https://app-area.radianbd.com/productImages/1754404045acnVB.png"
+      "/images/products/balloon-amp-flower-04-1.png",
+      "/images/products/balloon-amp-flower-04-2.png",
+      "/images/products/balloon-amp-flower-04-3.png"
     ],
     "description": "Custom Balloon Gift Box with Pink Roses & Blue Confetti Balloons – Personalized Name Decoration",
     "content": {
@@ -14174,13 +14174,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/FoHpQ1769257744.png",
+    "image": "/images/products/balloon-01-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/FoHpQ1769257744.png",
-      "https://app-area.radianbd.com/productImages/1769257745ToDbr.png",
-      "https://app-area.radianbd.com/productImages/1769257746Shjqg.png",
-      "https://app-area.radianbd.com/productImages/1769257747KL7la.png",
-      "https://app-area.radianbd.com/productImages/1769257748N7XzO.png"
+      "/images/products/balloon-01-1.png",
+      "/images/products/balloon-01-2.png",
+      "/images/products/balloon-01-3.png",
+      "/images/products/balloon-01-4.png",
+      "/images/products/balloon-01-5.png"
     ],
     "description": "Luxury Black & Gold Hot Air Balloon Gift Box – Custom Birthday Balloon for Dad/Grandpa",
     "content": {
@@ -14314,11 +14314,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/CSLzc1754405153.png",
+    "image": "/images/products/balloon-chocolate-amp-flower-5-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/CSLzc1754405153.png",
-      "https://app-area.radianbd.com/productImages/1754405153Mhm1U.png",
-      "https://app-area.radianbd.com/productImages/1754405154wI5R7.png"
+      "/images/products/balloon-chocolate-amp-flower-5-1.png",
+      "/images/products/balloon-chocolate-amp-flower-5-2.png",
+      "/images/products/balloon-chocolate-amp-flower-5-3.png"
     ],
     "description": "Welcome Baby Girl Gift Box – Personalized Hot Air Balloon Hamper with Roses & Chocolates",
     "content": {
@@ -14457,10 +14457,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/t2qDh1754405278.png",
+    "image": "/images/products/balloon-chocolate-amp-flower-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/t2qDh1754405278.png",
-      "https://app-area.radianbd.com/productImages/1754405279wCSuI.png"
+      "/images/products/balloon-chocolate-amp-flower-4-1.png",
+      "/images/products/balloon-chocolate-amp-flower-4-2.png"
     ],
     "description": "Purple Birthday Balloon Hamper – Hot Air Balloon Gift Box with Silk Flowers & Ferrero Rocher",
     "content": {
@@ -14596,11 +14596,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/PLD4q1754405405.png",
+    "image": "/images/products/balloon-chocolate-amp-flower-3-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/PLD4q1754405405.png",
-      "https://app-area.radianbd.com/productImages/1754405406VGicK.png",
-      "https://app-area.radianbd.com/productImages/1754405407FokvA.png"
+      "/images/products/balloon-chocolate-amp-flower-3-1.png",
+      "/images/products/balloon-chocolate-amp-flower-3-2.png",
+      "/images/products/balloon-chocolate-amp-flower-3-3.png"
     ],
     "description": "Welcome Baby Boy Balloon Hamper – Personalized Newborn Gift Box with Blue Theme & Chocolates",
     "content": {
@@ -14739,10 +14739,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/SfJ031754405532.png",
+    "image": "/images/products/balloon-amp-flower-03-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/SfJ031754405532.png",
-      "https://app-area.radianbd.com/productImages/1754405533ZSWtg.png"
+      "/images/products/balloon-amp-flower-03-1.png",
+      "/images/products/balloon-amp-flower-03-2.png"
     ],
     "description": "Welcome Home Balloon Flower Hamper – Personalized Pink Hot Air Balloon Gift with Silk Flowers",
     "content": {
@@ -14873,10 +14873,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/alHQd1754405655.png",
+    "image": "/images/products/balloon-amp-flower-02-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/alHQd1754405655.png",
-      "https://app-area.radianbd.com/productImages/1754405655B0NKl.png"
+      "/images/products/balloon-amp-flower-02-1.png",
+      "/images/products/balloon-amp-flower-02-2.png"
     ],
     "description": "Personalized Welcome Baby Balloon Hamper – Pink Hot Air Balloon with Fresh Roses and Crown Topper",
     "content": {
@@ -15023,10 +15023,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/7qNGe1754405807.png",
+    "image": "/images/products/balloon-amp-flower-01-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/7qNGe1754405807.png",
-      "https://app-area.radianbd.com/productImages/1754405808sl6eO.png"
+      "/images/products/balloon-amp-flower-01-1.png",
+      "/images/products/balloon-amp-flower-01-2.png"
     ],
     "description": "Elegant Birthday Balloon Gift Box – Rose Gold Hot Air Balloon with Peach Roses & Black Ribbon",
     "content": {
@@ -15154,11 +15154,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gN72L1755949616.png",
+    "image": "/images/products/rose-27-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/gN72L1755949616.png",
-      "https://app-area.radianbd.com/productImages/1755949617fVIu9.png",
-      "https://app-area.radianbd.com/productImages/1755949617tlv13.png"
+      "/images/products/rose-27-1.png",
+      "/images/products/rose-27-2.png",
+      "/images/products/rose-27-3.png"
     ],
     "description": "Passion & Purity Rose Bouquet",
     "content": {
@@ -15305,12 +15305,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/vMLXe1782213368.png",
+    "image": "/images/products/rose-29-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/vMLXe1782213368.png",
-      "https://app-area.radianbd.com/productImages/1782213368sPh3T.png",
-      "https://app-area.radianbd.com/productImages/1782213370jN1VK.png",
-      "https://app-area.radianbd.com/productImages/17822133714GOBJ.png"
+      "/images/products/rose-29-1.png",
+      "/images/products/rose-29-2.png",
+      "/images/products/rose-29-3.png",
+      "/images/products/rose-29-4.png"
     ],
     "description": "Trio of Love Round Rose Bouquet",
     "content": {
@@ -15448,11 +15448,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/aNrDM1781015890.png",
+    "image": "/images/products/rose-30-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/aNrDM1781015890.png",
-      "https://app-area.radianbd.com/productImages/1781015891mzxSV.png",
-      "https://app-area.radianbd.com/productImages/1781015894kQ42i.png"
+      "/images/products/rose-30-1.png",
+      "/images/products/rose-30-2.png",
+      "/images/products/rose-30-3.png"
     ],
     "description": "Pure Grace White Rose Bouquet",
     "content": {
@@ -15586,11 +15586,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/ftzw81782640301.png",
+    "image": "/images/products/rose-31-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/ftzw81782640301.png",
-      "https://app-area.radianbd.com/productImages/17826403018vdhy.png",
-      "https://app-area.radianbd.com/productImages/17826403036Djd9.png"
+      "/images/products/rose-31-1.png",
+      "/images/products/rose-31-2.png",
+      "/images/products/rose-31-3.png"
     ],
     "description": "Peachy Bloom Mini Rose Bouquet",
     "content": {
@@ -15722,12 +15722,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/VitRx1781615153.png",
+    "image": "/images/products/rose-32-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/VitRx1781615153.png",
-      "https://app-area.radianbd.com/productImages/1781615153A8S5d.png",
-      "https://app-area.radianbd.com/productImages/17816151542iEyR.png",
-      "https://app-area.radianbd.com/productImages/1781615155SnthR.png"
+      "/images/products/rose-32-1.png",
+      "/images/products/rose-32-2.png",
+      "/images/products/rose-32-3.png",
+      "/images/products/rose-32-4.png"
     ],
     "description": "Order our classic 20-stem white rose hand bouquet accented with delicate limonium. Elegantly wrapped in peach-nude paper. Perfect for weddings, graduations, and sincere gifts.",
     "content": {
@@ -15925,12 +15925,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Y3wwm1755953047.png",
+    "image": "/images/products/lily-10-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/Y3wwm1755953047.png",
-      "https://app-area.radianbd.com/productImages/1755953047zRRsC.png",
-      "https://app-area.radianbd.com/productImages/1755953047tVauc.png",
-      "https://app-area.radianbd.com/productImages/1755953048fmUzd.png"
+      "/images/products/lily-10-1.png",
+      "/images/products/lily-10-2.png",
+      "/images/products/lily-10-3.png",
+      "/images/products/lily-10-4.png"
     ],
     "description": "Blushing Elegance Pink Lily Bouquet",
     "content": {
@@ -16060,11 +16060,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/CGard1755953402.png",
+    "image": "/images/products/orchid-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/CGard1755953402.png",
-      "https://app-area.radianbd.com/productImages/1755953402zCym1.png",
-      "https://app-area.radianbd.com/productImages/1755953402A67fc.png"
+      "/images/products/orchid-6-1.png",
+      "/images/products/orchid-6-2.png",
+      "/images/products/orchid-6-3.png"
     ],
     "description": "Royal Charm Orchid Bag Bouquet",
     "content": {
@@ -16194,12 +16194,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/sbZ391755953597.png",
+    "image": "/images/products/orchid-7-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/sbZ391755953597.png",
-      "https://app-area.radianbd.com/productImages/1755953597iuDls.png",
-      "https://app-area.radianbd.com/productImages/1755953597jatlh.png",
-      "https://app-area.radianbd.com/productImages/1755953598xRr5v.png"
+      "/images/products/orchid-7-1.png",
+      "/images/products/orchid-7-2.png",
+      "/images/products/orchid-7-3.png",
+      "/images/products/orchid-7-4.png"
     ],
     "description": "Midnight Orchid Wrapped Elegance",
     "content": {
@@ -16328,12 +16328,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/LbItq1782282847.png",
+    "image": "/images/products/mix-flower-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/LbItq1782282847.png",
-      "https://app-area.radianbd.com/productImages/1782282847HD28q.png",
-      "https://app-area.radianbd.com/productImages/1782282848qq5hJ.png",
-      "https://app-area.radianbd.com/productImages/1782282850wqYok.png"
+      "/images/products/mix-flower-1-1.png",
+      "/images/products/mix-flower-1-2.png",
+      "/images/products/mix-flower-1-3.png",
+      "/images/products/mix-flower-1-4.png"
     ],
     "description": "Serene Bloom White Lily & Rose Bouquet",
     "content": {
@@ -16472,13 +16472,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/0EHsE1755958892.png",
+    "image": "/images/products/mix-flower-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/0EHsE1755958892.png",
-      "https://app-area.radianbd.com/productImages/1755958892saF8q.png",
-      "https://app-area.radianbd.com/productImages/1755958892io3sr.png",
-      "https://app-area.radianbd.com/productImages/1755958892VebRk.png",
-      "https://app-area.radianbd.com/productImages/1755958892gj3Em.png"
+      "/images/products/mix-flower-2-1.png",
+      "/images/products/mix-flower-2-2.png",
+      "/images/products/mix-flower-2-3.png",
+      "/images/products/mix-flower-2-4.png",
+      "/images/products/mix-flower-2-5.png"
     ],
     "description": "Sun-Kissed Joy Sunflower Bouquet",
     "content": {
@@ -16618,12 +16618,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/moStJ1755959763.png",
+    "image": "/images/products/mix-flower-3-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/moStJ1755959763.png",
-      "https://app-area.radianbd.com/productImages/1755959763YfNv9.png",
-      "https://app-area.radianbd.com/productImages/1755959764U3mO5.png",
-      "https://app-area.radianbd.com/productImages/17559597649XImR.png"
+      "/images/products/mix-flower-3-1.png",
+      "/images/products/mix-flower-3-2.png",
+      "/images/products/mix-flower-3-3.png",
+      "/images/products/mix-flower-3-4.png"
     ],
     "description": "Bloom & Bliss Chocolate Surprise Bouquet",
     "content": {
@@ -16775,12 +16775,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/bUUXK1785070271.png",
+    "image": "/images/products/mix-flower-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/bUUXK1785070271.png",
-      "https://app-area.radianbd.com/productImages/1785070272KZFT1.png",
-      "https://app-area.radianbd.com/productImages/1785070273SNcfJ.png",
-      "https://app-area.radianbd.com/productImages/1785070274WKhqt.png"
+      "/images/products/mix-flower-4-1.png",
+      "/images/products/mix-flower-4-2.png",
+      "/images/products/mix-flower-4-3.png",
+      "/images/products/mix-flower-4-4.png"
     ],
     "description": "Divine Harmony Orchid & Rose Bag",
     "content": {
@@ -16912,11 +16912,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/rkBwh1755961077.png",
+    "image": "/images/products/mix-flower-5-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/rkBwh1755961077.png",
-      "https://app-area.radianbd.com/productImages/1755961077aEyzS.png",
-      "https://app-area.radianbd.com/productImages/1755961077COgMs.png"
+      "/images/products/mix-flower-5-1.png",
+      "/images/products/mix-flower-5-2.png",
+      "/images/products/mix-flower-5-3.png"
     ],
     "description": "Color Crush Mixed Bloom Bag",
     "content": {
@@ -17057,11 +17057,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/YmaUg1755961202.png",
+    "image": "/images/products/mix-flower-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/YmaUg1755961202.png",
-      "https://app-area.radianbd.com/productImages/1755961202S7Sdm.png",
-      "https://app-area.radianbd.com/productImages/1755961203vZyAv.png"
+      "/images/products/mix-flower-6-1.png",
+      "/images/products/mix-flower-6-2.png",
+      "/images/products/mix-flower-6-3.png"
     ],
     "description": "Blush Serenity Lily & Rose Bouquet",
     "content": {
@@ -17204,12 +17204,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/AIuK31755962377.png",
+    "image": "/images/products/mix-flower-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/AIuK31755962377.png",
-      "https://app-area.radianbd.com/productImages/17559623770Ndm1.png",
-      "https://app-area.radianbd.com/productImages/1755962377dFKui.png",
-      "https://app-area.radianbd.com/productImages/1755962377VMNhD.png"
+      "/images/products/mix-flower-8-1.png",
+      "/images/products/mix-flower-8-2.png",
+      "/images/products/mix-flower-8-3.png",
+      "/images/products/mix-flower-8-4.png"
     ],
     "description": "Blush Bloom Lily & Rose Bag",
     "content": {
@@ -17336,13 +17336,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/snX531755962604.png",
+    "image": "/images/products/mix-flower-9-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/snX531755962604.png",
-      "https://app-area.radianbd.com/productImages/1755962569oj1VU.png",
-      "https://app-area.radianbd.com/productImages/1755962569WgwVs.png",
-      "https://app-area.radianbd.com/productImages/1755962569do5kA.png",
-      "https://app-area.radianbd.com/productImages/17559626397VsdF.png"
+      "/images/products/mix-flower-9-1.png",
+      "/images/products/mix-flower-9-2.png",
+      "/images/products/mix-flower-9-3.png",
+      "/images/products/mix-flower-9-4.png",
+      "/images/products/mix-flower-9-5.png"
     ],
     "description": "Sunset Spark Mixed Bloom Bouquet",
     "content": {
@@ -17482,12 +17482,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/uebbA1782280528.png",
+    "image": "/images/products/mix-flower-10-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/uebbA1782280528.png",
-      "https://app-area.radianbd.com/productImages/1782280529dvkqG.png",
-      "https://app-area.radianbd.com/productImages/17822805318MBaC.png",
-      "https://app-area.radianbd.com/productImages/1782280532nc10g.png"
+      "/images/products/mix-flower-10-1.png",
+      "/images/products/mix-flower-10-2.png",
+      "/images/products/mix-flower-10-3.png",
+      "/images/products/mix-flower-10-4.png"
     ],
     "description": "Celebration Grande Mixed Flower Bouquet",
     "content": {
@@ -17640,13 +17640,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/sQbMI1755963099.png",
+    "image": "/images/products/mix-flower-11-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/sQbMI1755963099.png",
-      "https://app-area.radianbd.com/productImages/1755963099tr68w.png",
-      "https://app-area.radianbd.com/productImages/1755963099iZGLh.png",
-      "https://app-area.radianbd.com/productImages/1755963100tgvK7.png",
-      "https://app-area.radianbd.com/productImages/1755963100BOhIk.png"
+      "/images/products/mix-flower-11-1.png",
+      "/images/products/mix-flower-11-2.png",
+      "/images/products/mix-flower-11-3.png",
+      "/images/products/mix-flower-11-4.png",
+      "/images/products/mix-flower-11-5.png"
     ],
     "description": "Golden Glow Yellow Lily Bouquet",
     "content": {
@@ -17784,12 +17784,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/rbjfx1755963305.png",
+    "image": "/images/products/mix-flower-12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/rbjfx1755963305.png",
-      "https://app-area.radianbd.com/productImages/175596326792K5w.png",
-      "https://app-area.radianbd.com/productImages/17559632671a6Xw.png",
-      "https://app-area.radianbd.com/productImages/1755963318Yvego.png"
+      "/images/products/mix-flower-12-1.png",
+      "/images/products/mix-flower-12-2.png",
+      "/images/products/mix-flower-12-3.png",
+      "/images/products/mix-flower-12-4.png"
     ],
     "description": "Vivid Romance Lily & Rose Bouquet",
     "content": {
@@ -17934,11 +17934,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/3Gwyn1755963996.png",
+    "image": "/images/products/mix-flower-15-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/3Gwyn1755963996.png",
-      "https://app-area.radianbd.com/productImages/175596399685MFR.png",
-      "https://app-area.radianbd.com/productImages/1755963996bQ5KC.png"
+      "/images/products/mix-flower-15-1.png",
+      "/images/products/mix-flower-15-2.png",
+      "/images/products/mix-flower-15-3.png"
     ],
     "description": "Royal White Lily & Gerbera Bouquet",
     "content": {
@@ -18079,11 +18079,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/m515l1782208481.png",
+    "image": "/images/products/mix-flower-16-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/m515l1782208481.png",
-      "https://app-area.radianbd.com/productImages/1782208482Ou8xe.png",
-      "https://app-area.radianbd.com/productImages/1782208594ieLgF.png"
+      "/images/products/mix-flower-16-1.png",
+      "/images/products/mix-flower-16-2.png",
+      "/images/products/mix-flower-16-3.png"
     ],
     "description": "Lily Love Bloom Bouquet",
     "content": {
@@ -18213,11 +18213,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/FBDHU1755964284.png",
+    "image": "/images/products/mix-flower-17-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/FBDHU1755964284.png",
-      "https://app-area.radianbd.com/productImages/17559642841KxKQ.png",
-      "https://app-area.radianbd.com/productImages/1755964284sAf1W.png"
+      "/images/products/mix-flower-17-1.png",
+      "/images/products/mix-flower-17-2.png",
+      "/images/products/mix-flower-17-3.png"
     ],
     "description": "Petal Kiss Lily Bouquet",
     "content": {
@@ -18358,12 +18358,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/kX0Ux1782221916.png",
+    "image": "/images/products/mix-flower-18-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/kX0Ux1782221916.png",
-      "https://app-area.radianbd.com/productImages/1782221917RDlyf.png",
-      "https://app-area.radianbd.com/productImages/1782221919ChItk.png",
-      "https://app-area.radianbd.com/productImages/1782221920qX0jq.png"
+      "/images/products/mix-flower-18-1.png",
+      "/images/products/mix-flower-18-2.png",
+      "/images/products/mix-flower-18-3.png",
+      "/images/products/mix-flower-18-4.png"
     ],
     "description": "Blissful Glow Lily & Gerbera Bouquet",
     "content": {
@@ -18506,11 +18506,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/3H1nM1755967945.png",
+    "image": "/images/products/mala-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/3H1nM1755967945.png",
-      "https://app-area.radianbd.com/productImages/17559679451NfXi.png",
-      "https://app-area.radianbd.com/productImages/1755967945q3KIk.png"
+      "/images/products/mala-1-1.png",
+      "/images/products/mala-1-2.png",
+      "/images/products/mala-1-3.png"
     ],
     "description": "Royal Wedding Flower Garland Set – Traditional White & Green Mala for Bride & Groom",
     "content": {
@@ -18601,10 +18601,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/C0qWg1755968121.png",
+    "image": "/images/products/mala-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/C0qWg1755968121.png",
-      "https://app-area.radianbd.com/productImages/1755968121Yzf96.png"
+      "/images/products/mala-2-1.png",
+      "/images/products/mala-2-2.png"
     ],
     "description": "Royal White & Pink Wedding Garland Set – Elegant for Bride & Groom",
     "content": {
@@ -18699,10 +18699,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/7iidq1756020092.png",
+    "image": "/images/products/mala-3-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/7iidq1756020092.png",
-      "https://app-area.radianbd.com/productImages/1756020092mdZuh.png"
+      "/images/products/mala-3-1.png",
+      "/images/products/mala-3-2.png"
     ],
     "description": "Premium Wedding Flower Garland Set – Traditional for Bride & Groom",
     "content": {
@@ -18795,10 +18795,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/jAsb21756020478.png",
+    "image": "/images/products/mala-4-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/jAsb21756020478.png",
-      "https://app-area.radianbd.com/productImages/1756020478mWBGu.png"
+      "/images/products/mala-4-1.png",
+      "/images/products/mala-4-2.png"
     ],
     "description": "Elegant Traditional Wedding Flower Garland Set for Bride and Groom",
     "content": {
@@ -18899,10 +18899,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/cvBYW1756020782.png",
+    "image": "/images/products/mala-5-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/cvBYW1756020782.png",
-      "https://app-area.radianbd.com/productImages/1756020592SeaqG.png"
+      "/images/products/mala-5-1.png",
+      "/images/products/mala-5-2.png"
     ],
     "description": "Premium Fresh Rose Wedding Garland – Traditional for Bride & Groom",
     "content": {
@@ -18995,10 +18995,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/1D9bC1756020935.png",
+    "image": "/images/products/mala-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/1D9bC1756020935.png",
-      "https://app-area.radianbd.com/productImages/1756020935pSsGQ.png"
+      "/images/products/mala-6-1.png",
+      "/images/products/mala-6-2.png"
     ],
     "description": "Royal Pink & White Rose Wedding Garland Set",
     "content": {
@@ -19094,9 +19094,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/lOPyz1756021060.png",
+    "image": "/images/products/mala-7-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/lOPyz1756021060.png"
+      "/images/products/mala-7-1.png"
     ],
     "description": "Elegant Rose & Gypsy Wedding Garland",
     "content": {
@@ -19186,9 +19186,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/ybPXn1756021185.png",
+    "image": "/images/products/mala-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/ybPXn1756021185.png"
+      "/images/products/mala-8-1.png"
     ],
     "description": "Red & White Rose Wedding Garland (Mala) Set – Elegant Floral for Marriage Ceremony",
     "content": {
@@ -19282,9 +19282,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/DZSUA1756021312.png",
+    "image": "/images/products/mala-9-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/DZSUA1756021312.png"
+      "/images/products/mala-9-1.png"
     ],
     "description": "Red & White Rose Garland – Traditional Design",
     "content": {
@@ -19374,10 +19374,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/5HBpW1756022327.png",
+    "image": "/images/products/mala-10-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/5HBpW1756022327.png",
-      "https://app-area.radianbd.com/productImages/1756022327RR16A.png"
+      "/images/products/mala-10-1.png",
+      "/images/products/mala-10-2.png"
     ],
     "description": "Classic Red & White Rose Garland Set",
     "content": {
@@ -19464,10 +19464,10 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/rRYY41756025806.png",
+    "image": "/images/products/mala-11-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/rRYY41756025806.png",
-      "https://app-area.radianbd.com/productImages/1756025806jzDAa.png"
+      "/images/products/mala-11-1.png",
+      "/images/products/mala-11-2.png"
     ],
     "description": "White Wedding Garland with Gypsy Flowers",
     "content": {
@@ -19587,9 +19587,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/ROq0P1756554549.png",
+    "image": "/images/products/teddy-01-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/ROq0P1756554549.png"
+      "/images/products/teddy-01-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19626,9 +19626,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/EatIz1756556415.png",
+    "image": "/images/products/teddy-03-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/EatIz1756556415.png"
+      "/images/products/teddy-03-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19665,9 +19665,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/oR1TR1756558406.png",
+    "image": "/images/products/vase-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/oR1TR1756558406.png"
+      "/images/products/vase-1-1.png"
     ],
     "description": "Explore our stylish vase collection — from classic glass to elegant crystal designs. Perfect for fresh flowers, home décor, or gifting, these vases add a touch of beauty and sophistication to any space.",
     "content": {
@@ -19704,9 +19704,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": false,
-    "image": "https://app-area.radianbd.com/productImages/bwHr91756556976.png",
+    "image": "/images/products/teddy-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/bwHr91756556976.png"
+      "/images/products/teddy-2-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19743,9 +19743,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/a52Po1756557360.png",
+    "image": "/images/products/teddy-13-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/a52Po1756557360.png"
+      "/images/products/teddy-13-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19782,9 +19782,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": false,
-    "image": "https://app-area.radianbd.com/productImages/O5bAj1756565698.png",
+    "image": "/images/products/vase-02-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/O5bAj1756565698.png"
+      "/images/products/vase-02-1.png"
     ],
     "description": "Explore our stylish vase collection — from classic glass to elegant crystal designs. Perfect for fresh flowers, home décor, or gifting, these vases add a touch of beauty and sophistication to any space.",
     "content": {
@@ -19821,9 +19821,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/108oM1756566014.png",
+    "image": "/images/products/vase-03-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/108oM1756566014.png"
+      "/images/products/vase-03-1.png"
     ],
     "description": "Explore our stylish vase collection — from classic glass to elegant crystal designs. Perfect for fresh flowers, home décor, or gifting, these vases add a touch of beauty and sophistication to any space.",
     "content": {
@@ -19860,9 +19860,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/7Sad61756568523.png",
+    "image": "/images/products/teddy-05-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/7Sad61756568523.png"
+      "/images/products/teddy-05-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19899,9 +19899,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/jXsfF1756568756.png",
+    "image": "/images/products/teddy-06-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/jXsfF1756568756.png"
+      "/images/products/teddy-06-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19938,9 +19938,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/WPGdX1756569178.png",
+    "image": "/images/products/teddy-07-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/WPGdX1756569178.png"
+      "/images/products/teddy-07-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -19977,9 +19977,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/JmKsC1756569413.png",
+    "image": "/images/products/teddy-08-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/JmKsC1756569413.png"
+      "/images/products/teddy-08-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -20016,9 +20016,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/piepF1756569651.png",
+    "image": "/images/products/teddy-09-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/piepF1756569651.png"
+      "/images/products/teddy-09-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -20055,9 +20055,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/hfwEX1756569839.png",
+    "image": "/images/products/teddy-10-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/hfwEX1756569839.png"
+      "/images/products/teddy-10-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -20094,9 +20094,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/78Cou1756570003.png",
+    "image": "/images/products/teddy-11-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/78Cou1756570003.png"
+      "/images/products/teddy-11-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -20133,9 +20133,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/RlDIL1756570196.png",
+    "image": "/images/products/teddy-12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/RlDIL1756570196.png"
+      "/images/products/teddy-12-1.png"
     ],
     "description": "Discover our adorable teddy bear collection — soft, huggable, and perfect for gifting. From romantic surprises to birthday presents, our plush toys bring joy, comfort, and love to every moment.",
     "content": {
@@ -20172,9 +20172,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/PzFrO1756740277.png",
+    "image": "/images/products/car-01-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/PzFrO1756740277.png"
+      "/images/products/car-01-1.png"
     ],
     "description": "Explore our premium wedding car decoration collection — beautifully styled with fresh flowers and elegant draping. Perfect for weddings, engagements, and grand celebrations, our designs add charm and sophistication to every journey.",
     "content": {
@@ -20211,9 +20211,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/BXIhI1756740880.png",
+    "image": "/images/products/car-02-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/BXIhI1756740880.png"
+      "/images/products/car-02-1.png"
     ],
     "description": "Explore our premium wedding car decoration collection — beautifully styled with fresh flowers and elegant draping. Perfect for weddings, engagements, and grand celebrations, our designs add charm and sophistication to every journey.",
     "content": {
@@ -20250,9 +20250,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/OrpGH1756741058.png",
+    "image": "/images/products/car-03-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/OrpGH1756741058.png"
+      "/images/products/car-03-1.png"
     ],
     "description": "Explore our premium wedding car decoration collection — beautifully styled with fresh flowers and elegant draping. Perfect for weddings, engagements, and grand celebrations, our designs add charm and sophistication to every journey.",
     "content": {
@@ -20289,9 +20289,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gIiTT1756741339.png",
+    "image": "/images/products/bed-01-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/gIiTT1756741339.png"
+      "/images/products/bed-01-1.png"
     ],
     "description": "Discover our elegant wedding bed decoration collection — beautifully styled with fresh flowers to create a dreamy and romantic atmosphere. Perfect for weddings, anniversaries, and intimate celebrations, our floral designs bring love and elegance to every",
     "content": {
@@ -20328,9 +20328,9 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/vB4rC1756741585.png",
+    "image": "/images/products/bed-02-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/vB4rC1756741585.png"
+      "/images/products/bed-02-1.png"
     ],
     "description": "Discover our elegant wedding bed decoration collection — beautifully styled with fresh flowers to create a dreamy and romantic atmosphere. Perfect for weddings, anniversaries, and intimate celebrations, our floral designs bring love and elegance to every",
     "content": {
@@ -20367,13 +20367,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/ouBbs1757159704.png",
+    "image": "/images/products/rose-11-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/ouBbs1757159704.png",
-      "https://app-area.radianbd.com/productImages/1757159704RAYhB.png",
-      "https://app-area.radianbd.com/productImages/1757159704ehSt5.png",
-      "https://app-area.radianbd.com/productImages/1757159705LsOI8.png",
-      "https://app-area.radianbd.com/productImages/1757159705kWJn4.png"
+      "/images/products/rose-11-1.png",
+      "/images/products/rose-11-2.png",
+      "/images/products/rose-11-3.png",
+      "/images/products/rose-11-4.png",
+      "/images/products/rose-11-5.png"
     ],
     "description": "Discover our exquisite bouquet collection — hand-crafted arrangements bursting with vibrant blooms. Ideal for birthdays, anniversaries, and heartfelt surprises, these elegant bouquets bring love, joy, and a touch of luxury to every moment.",
     "content": {
@@ -20482,13 +20482,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/GoDCS1757235279.png",
+    "image": "/images/products/mix-flower-22-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/GoDCS1757235279.png",
-      "https://app-area.radianbd.com/productImages/1757235279VBGbX.png",
-      "https://app-area.radianbd.com/productImages/1757235279usvvn.png",
-      "https://app-area.radianbd.com/productImages/1757235280gXD7n.png",
-      "https://app-area.radianbd.com/productImages/1757235280UhzPK.png"
+      "/images/products/mix-flower-22-1.png",
+      "/images/products/mix-flower-22-2.png",
+      "/images/products/mix-flower-22-3.png",
+      "/images/products/mix-flower-22-4.png",
+      "/images/products/mix-flower-22-5.png"
     ],
     "description": "Celebrate every moment with our thoughtfully curated flower collection. From romantic gestures to heartfelt thank‑yous, these blooms bring beauty, warmth and emotion to any occasion. Each arrangement is designed to convey your sentiments with grace and el",
     "content": {
@@ -20598,12 +20598,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/yj4gU1757241907.png",
+    "image": "/images/products/lily-11-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/yj4gU1757241907.png",
-      "https://app-area.radianbd.com/productImages/1757241907uGka7.png",
-      "https://app-area.radianbd.com/productImages/1757241908uQonH.png",
-      "https://app-area.radianbd.com/productImages/1757241908fxh4F.png"
+      "/images/products/lily-11-1.png",
+      "/images/products/lily-11-2.png",
+      "/images/products/lily-11-3.png",
+      "/images/products/lily-11-4.png"
     ],
     "description": "Celebrate every moment with our thoughtfully curated flower collection. From romantic gestures to heartfelt thank‑yous, these blooms bring beauty, warmth and emotion to any occasion. Each arrangement is designed to convey your sentiments with grace and el",
     "content": {
@@ -20708,13 +20708,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/QG37P1757246457.png",
+    "image": "/images/products/balloon-amp-taddy-1-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/QG37P1757246457.png",
-      "https://app-area.radianbd.com/productImages/1757246458nhZxP.png",
-      "https://app-area.radianbd.com/productImages/1757246458THn9H.png",
-      "https://app-area.radianbd.com/productImages/1757246458phw9g.png",
-      "https://app-area.radianbd.com/productImages/1757246458Pnzp4.png"
+      "/images/products/balloon-amp-taddy-1-1.png",
+      "/images/products/balloon-amp-taddy-1-2.png",
+      "/images/products/balloon-amp-taddy-1-3.png",
+      "/images/products/balloon-amp-taddy-1-4.png",
+      "/images/products/balloon-amp-taddy-1-5.png"
     ],
     "description": "Celebrate anniversaries with our balloon & teddy gift box featuring fresh roses. A romantic arrangement that expresses love and joy on meaningful milestones.",
     "content": {
@@ -20828,11 +20828,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/vhsSl1757307237.png",
+    "image": "/images/products/mix-chocolate-7-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/vhsSl1757307237.png",
-      "https://app-area.radianbd.com/productImages/1757307237HK7Zl.png",
-      "https://app-area.radianbd.com/productImages/1757307238gSf6j.png"
+      "/images/products/mix-chocolate-7-1.png",
+      "/images/products/mix-chocolate-7-2.png",
+      "/images/products/mix-chocolate-7-3.png"
     ],
     "description": "",
     "content": {
@@ -20878,11 +20878,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Luvda1757309326.png",
+    "image": "/images/products/mix-chocolate-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/Luvda1757309326.png",
-      "https://app-area.radianbd.com/productImages/1757309327j2gUV.png",
-      "https://app-area.radianbd.com/productImages/17573093278b1qN.png"
+      "/images/products/mix-chocolate-8-1.png",
+      "/images/products/mix-chocolate-8-2.png",
+      "/images/products/mix-chocolate-8-3.png"
     ],
     "description": "",
     "content": {
@@ -20943,11 +20943,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/dxBag1757308795.png",
+    "image": "/images/products/mix-flower-19-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/dxBag1757308795.png",
-      "https://app-area.radianbd.com/productImages/17573087958xd7t.png",
-      "https://app-area.radianbd.com/productImages/1757308795ahUvr.png"
+      "/images/products/mix-flower-19-1.png",
+      "/images/products/mix-flower-19-2.png",
+      "/images/products/mix-flower-19-3.png"
     ],
     "description": "Blissful Glow Lily & Gerbera Bouquet",
     "content": {
@@ -21100,11 +21100,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/AhtlB1757309196.png",
+    "image": "/images/products/gerbera-7-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/AhtlB1757309196.png",
-      "https://app-area.radianbd.com/productImages/1757309196FPr4O.png",
-      "https://app-area.radianbd.com/productImages/17573091977eDn9.png"
+      "/images/products/gerbera-7-1.png",
+      "/images/products/gerbera-7-2.png",
+      "/images/products/gerbera-7-3.png"
     ],
     "description": "Elegant Pink Gerbera Flower Bouquet",
     "content": {
@@ -21230,11 +21230,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/HLHGb1757309603.png",
+    "image": "/images/products/mix-flower-20-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/HLHGb1757309603.png",
-      "https://app-area.radianbd.com/productImages/1757309604KcWTN.png",
-      "https://app-area.radianbd.com/productImages/1757309604ls58f.png"
+      "/images/products/mix-flower-20-1.png",
+      "/images/products/mix-flower-20-2.png",
+      "/images/products/mix-flower-20-3.png"
     ],
     "description": "Blissful Glow Lily & Gerbera Bouquet",
     "content": {
@@ -21415,12 +21415,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/zIuJF1757309874.png",
+    "image": "/images/products/mix-flower-21-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/zIuJF1757309874.png",
-      "https://app-area.radianbd.com/productImages/1757309875wasIQ.png",
-      "https://app-area.radianbd.com/productImages/1757309875H7Jyf.png",
-      "https://app-area.radianbd.com/productImages/1757309875narDD.png"
+      "/images/products/mix-flower-21-1.png",
+      "/images/products/mix-flower-21-2.png",
+      "/images/products/mix-flower-21-3.png",
+      "/images/products/mix-flower-21-4.png"
     ],
     "description": "Blissful Glow Lily & Gerbera Bouquet",
     "content": {
@@ -21563,12 +21563,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/xwLx61757565726.png",
+    "image": "/images/products/orchid-8-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/xwLx61757565726.png",
-      "https://app-area.radianbd.com/productImages/17575657272RzA2.png",
-      "https://app-area.radianbd.com/productImages/1757565727t04rZ.png",
-      "https://app-area.radianbd.com/productImages/175756572800CCX.png"
+      "/images/products/orchid-8-1.png",
+      "/images/products/orchid-8-2.png",
+      "/images/products/orchid-8-3.png",
+      "/images/products/orchid-8-4.png"
     ],
     "description": "Royal Orchid Elegance Bouquet",
     "content": {
@@ -21680,13 +21680,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/GGShG1757498482.png",
+    "image": "/images/products/rose-17-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/GGShG1757498482.png",
-      "https://app-area.radianbd.com/productImages/1757498483JIbCD.png",
-      "https://app-area.radianbd.com/productImages/1757498483YI6Qj.png",
-      "https://app-area.radianbd.com/productImages/1757498483zAI2B.png",
-      "https://app-area.radianbd.com/productImages/1757498483CXBMB.png"
+      "/images/products/rose-17-1.png",
+      "/images/products/rose-17-2.png",
+      "/images/products/rose-17-3.png",
+      "/images/products/rose-17-4.png",
+      "/images/products/rose-17-5.png"
     ],
     "description": "",
     "content": {
@@ -21849,11 +21849,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/668FC1757579929.png",
+    "image": "/images/products/rose-22-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/668FC1757579929.png",
-      "https://app-area.radianbd.com/productImages/175757992977nEs.png",
-      "https://app-area.radianbd.com/productImages/1757579929i1kfF.png"
+      "/images/products/rose-22-1.png",
+      "/images/products/rose-22-2.png",
+      "/images/products/rose-22-3.png"
     ],
     "description": "Discover premium fresh flowers and elegant bouquets at Radian Flower & Gift Shop. Perfect for birthdays, anniversaries, weddings, and all special occasions. Order online and surprise your loved ones with beauty and elegance.",
     "content": {
@@ -21989,12 +21989,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Vq6lf1757669276.png",
+    "image": "/images/products/mix-flower-23-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/Vq6lf1757669276.png",
-      "https://app-area.radianbd.com/productImages/1757669277SjpjC.png",
-      "https://app-area.radianbd.com/productImages/1757669278eVmME.png",
-      "https://app-area.radianbd.com/productImages/1757669278s14xs.png"
+      "/images/products/mix-flower-23-1.png",
+      "/images/products/mix-flower-23-2.png",
+      "/images/products/mix-flower-23-3.png",
+      "/images/products/mix-flower-23-4.png"
     ],
     "description": "Discover premium fresh flowers and elegant bouquets at Radian Flower & Gift Shop. Perfect for birthdays, anniversaries, weddings, and all special occasions. Order online and surprise your loved ones with beauty and elegance.",
     "content": {
@@ -22076,12 +22076,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/9WCPF1757675230.png",
+    "image": "/images/products/mix-flower-24-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/9WCPF1757675230.png",
-      "https://app-area.radianbd.com/productImages/17576752305SqpG.png",
-      "https://app-area.radianbd.com/productImages/17576752314L3wZ.png",
-      "https://app-area.radianbd.com/productImages/1757675231tSrvx.png"
+      "/images/products/mix-flower-24-1.png",
+      "/images/products/mix-flower-24-2.png",
+      "/images/products/mix-flower-24-3.png",
+      "/images/products/mix-flower-24-4.png"
     ],
     "description": "Discover premium fresh flowers and elegant bouquets at Radian Flower & Gift Shop. Perfect for birthdays, anniversaries, weddings, and all special occasions. Order online and surprise your loved ones with beauty and elegance.",
     "content": {
@@ -22222,12 +22222,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/X82d11760507024.png",
+    "image": "/images/products/mix-flower-26-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/X82d11760507024.png",
-      "https://app-area.radianbd.com/productImages/1757676326VLA5t.png",
-      "https://app-area.radianbd.com/productImages/1757676327Yx7I6.png",
-      "https://app-area.radianbd.com/productImages/1757676327eW3xP.png"
+      "/images/products/mix-flower-26-1.png",
+      "/images/products/mix-flower-26-2.png",
+      "/images/products/mix-flower-26-3.png",
+      "/images/products/mix-flower-26-4.png"
     ],
     "description": "Discover premium fresh flowers and elegant bouquets at Radian Flower & Gift Shop. Perfect for birthdays, anniversaries, weddings, and all special occasions. Order online and surprise your loved ones with beauty and elegance.",
     "content": {
@@ -22356,11 +22356,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/gcMnp1757677928.png",
+    "image": "/images/products/lily12-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/gcMnp1757677928.png",
-      "https://app-area.radianbd.com/productImages/17576779299dBR2.png",
-      "https://app-area.radianbd.com/productImages/1757677929MhLO8.png"
+      "/images/products/lily12-1.png",
+      "/images/products/lily12-2.png",
+      "/images/products/lily12-3.png"
     ],
     "description": "Discover premium fresh flowers and elegant bouquets at Radian Flower & Gift Shop. Perfect for birthdays, anniversaries, weddings, and all special occasions. Order online and surprise your loved ones with beauty and elegance.",
     "content": {
@@ -22457,11 +22457,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/BKrNT1757679997.png",
+    "image": "/images/products/mix-flower-35-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/BKrNT1757679997.png",
-      "https://app-area.radianbd.com/productImages/17576799982dyTg.png",
-      "https://app-area.radianbd.com/productImages/1757679998sVMSD.png"
+      "/images/products/mix-flower-35-1.png",
+      "/images/products/mix-flower-35-2.png",
+      "/images/products/mix-flower-35-3.png"
     ],
     "description": "Discover premium fresh flowers and elegant bouquets at Radian Flower & Gift Shop. Perfect for birthdays, anniversaries, weddings, and all special occasions. Order online and surprise your loved ones with beauty and elegance",
     "content": {
@@ -22556,12 +22556,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/93s051784381721.png",
+    "image": "/images/products/lily-13-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/93s051784381721.png",
-      "https://app-area.radianbd.com/productImages/1784381721rSbDW.png",
-      "https://app-area.radianbd.com/productImages/1784381723xdwXd.png",
-      "https://app-area.radianbd.com/productImages/1784381725L36mU.png"
+      "/images/products/lily-13-1.png",
+      "/images/products/lily-13-2.png",
+      "/images/products/lily-13-3.png",
+      "/images/products/lily-13-4.png"
     ],
     "description": "",
     "content": {
@@ -22686,11 +22686,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/Pka8J1758085853.png",
+    "image": "/images/products/mix-flower-25-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/Pka8J1758085853.png",
-      "https://app-area.radianbd.com/productImages/1758085853htM6d.png",
-      "https://app-area.radianbd.com/productImages/1758085853rXUUO.png"
+      "/images/products/mix-flower-25-1.png",
+      "/images/products/mix-flower-25-2.png",
+      "/images/products/mix-flower-25-3.png"
     ],
     "description": "",
     "content": {
@@ -22758,13 +22758,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/sCfPe1758086200.png",
+    "image": "/images/products/carnation-6-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/sCfPe1758086200.png",
-      "https://app-area.radianbd.com/productImages/1758086200fEH68.png",
-      "https://app-area.radianbd.com/productImages/17580862006xM95.png",
-      "https://app-area.radianbd.com/productImages/1758086201UkXDW.png",
-      "https://app-area.radianbd.com/productImages/1758086201GpLtR.png"
+      "/images/products/carnation-6-1.png",
+      "/images/products/carnation-6-2.png",
+      "/images/products/carnation-6-3.png",
+      "/images/products/carnation-6-4.png",
+      "/images/products/carnation-6-5.png"
     ],
     "description": "",
     "content": {
@@ -22829,13 +22829,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/dxCGl1758086402.png",
+    "image": "/images/products/mix-flower-27-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/dxCGl1758086402.png",
-      "https://app-area.radianbd.com/productImages/1758086403IPtRZ.png",
-      "https://app-area.radianbd.com/productImages/1758086403ysHez.png",
-      "https://app-area.radianbd.com/productImages/1758086403sD869.png",
-      "https://app-area.radianbd.com/productImages/1758086403hPsQx.png"
+      "/images/products/mix-flower-27-1.png",
+      "/images/products/mix-flower-27-2.png",
+      "/images/products/mix-flower-27-3.png",
+      "/images/products/mix-flower-27-4.png",
+      "/images/products/mix-flower-27-5.png"
     ],
     "description": "",
     "content": {
@@ -22903,11 +22903,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/EHEbp1758086549.png",
+    "image": "/images/products/mix-flower-28-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/EHEbp1758086549.png",
-      "https://app-area.radianbd.com/productImages/1758086549iq1Sn.png",
-      "https://app-area.radianbd.com/productImages/1758086549NmiTh.png"
+      "/images/products/mix-flower-28-1.png",
+      "/images/products/mix-flower-28-2.png",
+      "/images/products/mix-flower-28-3.png"
     ],
     "description": "",
     "content": {
@@ -22983,12 +22983,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/dk73A1758086618.png",
+    "image": "/images/products/mix-flower-30-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/dk73A1758086618.png",
-      "https://app-area.radianbd.com/productImages/1758086618y61RK.png",
-      "https://app-area.radianbd.com/productImages/1758086618qOnCT.png",
-      "https://app-area.radianbd.com/productImages/1758086618RcopK.png"
+      "/images/products/mix-flower-30-1.png",
+      "/images/products/mix-flower-30-2.png",
+      "/images/products/mix-flower-30-3.png",
+      "/images/products/mix-flower-30-4.png"
     ],
     "description": "",
     "content": {
@@ -23060,12 +23060,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/u4SIK1758086693.png",
+    "image": "/images/products/mix-flower-29-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/u4SIK1758086693.png",
-      "https://app-area.radianbd.com/productImages/1758086693fR3vx.png",
-      "https://app-area.radianbd.com/productImages/1758086694h1fzp.png",
-      "https://app-area.radianbd.com/productImages/1758086694xYLtK.png"
+      "/images/products/mix-flower-29-1.png",
+      "/images/products/mix-flower-29-2.png",
+      "/images/products/mix-flower-29-3.png",
+      "/images/products/mix-flower-29-4.png"
     ],
     "description": "",
     "content": {
@@ -23138,12 +23138,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/JVMuC1758086789.png",
+    "image": "/images/products/mix-flower-31-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/JVMuC1758086789.png",
-      "https://app-area.radianbd.com/productImages/1758086789nRHr3.png",
-      "https://app-area.radianbd.com/productImages/17580867893DQYj.png",
-      "https://app-area.radianbd.com/productImages/1758086789fB3PP.png"
+      "/images/products/mix-flower-31-1.png",
+      "/images/products/mix-flower-31-2.png",
+      "/images/products/mix-flower-31-3.png",
+      "/images/products/mix-flower-31-4.png"
     ],
     "description": "",
     "content": {
@@ -23212,12 +23212,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/v2brL1783935462.png",
+    "image": "/images/products/lily-22-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/v2brL1783935462.png",
-      "https://app-area.radianbd.com/productImages/1783935463U0Hii.png",
-      "https://app-area.radianbd.com/productImages/1783935464SQhUd.png",
-      "https://app-area.radianbd.com/productImages/17839354655v1aX.png"
+      "/images/products/lily-22-1.png",
+      "/images/products/lily-22-2.png",
+      "/images/products/lily-22-3.png",
+      "/images/products/lily-22-4.png"
     ],
     "description": "Purchase our gorgeous fresh single pink lily stick bouquet. Beautifully nestled with white gypsy fillers in a red crown wrap with a butterfly accent and sheer white bow.",
     "content": {
@@ -23415,12 +23415,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/EDeSg1783934998.png",
+    "image": "/images/products/mix-flower-68-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/EDeSg1783934998.png",
-      "https://app-area.radianbd.com/productImages/1783934999Q437t.png",
-      "https://app-area.radianbd.com/productImages/1783935000zWrqz.png",
-      "https://app-area.radianbd.com/productImages/1783935001ltMG8.png"
+      "/images/products/mix-flower-68-1.png",
+      "/images/products/mix-flower-68-2.png",
+      "/images/products/mix-flower-68-3.png",
+      "/images/products/mix-flower-68-4.png"
     ],
     "description": "Shop our gorgeous mixed fresh flower butterfly bouquet featuring a sunflower, gerbera, lilies, and roses elegantly presented in a pink crown wrap.",
     "content": {
@@ -23607,13 +23607,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/1y9se1783934293.png",
+    "image": "/images/products/rose-78-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/1y9se1783934293.png",
-      "https://app-area.radianbd.com/productImages/1783934294AQVOc.png",
-      "https://app-area.radianbd.com/productImages/1783934295PR2R1.png",
-      "https://app-area.radianbd.com/productImages/1783934296Qu3tE.png",
-      "https://app-area.radianbd.com/productImages/1783934297ClLSY.png"
+      "/images/products/rose-78-1.png",
+      "/images/products/rose-78-2.png",
+      "/images/products/rose-78-3.png",
+      "/images/products/rose-78-4.png",
+      "/images/products/rose-78-5.png"
     ],
     "description": "Purchase our exquisite single Chinese baby pink rose bouquet. Artfully nestled with gypsy and limu fillers in a pink crown wrap with a butterfly accent.",
     "content": {
@@ -23834,11 +23834,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/RbA3M1780576547.png",
+    "image": "/images/products/tulip-3-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/RbA3M1780576547.png",
-      "https://app-area.radianbd.com/productImages/17805765494PcZG.png",
-      "https://app-area.radianbd.com/productImages/17805765511N92A.png"
+      "/images/products/tulip-3-1.png",
+      "/images/products/tulip-3-2.png",
+      "/images/products/tulip-3-3.png"
     ],
     "description": "Buy a luxurious 10-stem fresh light pink tulip bouquet. Beautifully layered in premium white wrapping with a pink satin bow. Perfect for birthdays and anniversaries.",
     "content": {
@@ -24006,11 +24006,11 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/65u0s1780574286.png",
+    "image": "/images/products/tulip-2-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/65u0s1780574286.png",
-      "https://app-area.radianbd.com/productImages/17805742875Q7WC.png",
-      "https://app-area.radianbd.com/productImages/1780574289XYtjV.png"
+      "/images/products/tulip-2-1.png",
+      "/images/products/tulip-2-2.png",
+      "/images/products/tulip-2-3.png"
     ],
     "description": "Shop our gorgeous artificial 20-stem white tulip bouquet. Artfully fanned in premium frosted wrap with gold borders and a white satin bow. An elegant, luxury gift.",
     "content": {
@@ -24194,13 +24194,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/XCagY1779609244.png",
+    "image": "/images/products/mix-flower-66-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/XCagY1779609244.png",
-      "https://app-area.radianbd.com/productImages/1779609244E94VM.png",
-      "https://app-area.radianbd.com/productImages/1779609245RVo1M.png",
-      "https://app-area.radianbd.com/productImages/1779609247pcSJg.png",
-      "https://app-area.radianbd.com/productImages/1779609249wrEfN.png"
+      "/images/products/mix-flower-66-1.png",
+      "/images/products/mix-flower-66-2.png",
+      "/images/products/mix-flower-66-3.png",
+      "/images/products/mix-flower-66-4.png",
+      "/images/products/mix-flower-66-5.png"
     ],
     "description": "Buy our gorgeous artificial pink lily and locally shaded rose handy bouquet. Beautifully fanned in premium pink waterproof wrap with a large white satin bow.",
     "content": {
@@ -24409,12 +24409,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/0fvIl1779544820.png",
+    "image": "/images/products/mix-flower-65-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/0fvIl1779544820.png",
-      "https://app-area.radianbd.com/productImages/1779544821Ust1h.png",
-      "https://app-area.radianbd.com/productImages/1779544828HRkQI.png",
-      "https://app-area.radianbd.com/productImages/17795448366jZZr.png"
+      "/images/products/mix-flower-65-1.png",
+      "/images/products/mix-flower-65-2.png",
+      "/images/products/mix-flower-65-3.png",
+      "/images/products/mix-flower-65-4.png"
     ],
     "description": "Shop our luxurious pink and white lily stand bouquet mixed with premium pink roses. Elegantly fanned in baby pink paper with gold borders. Perfect self-standing gift.",
     "content": {
@@ -24653,12 +24653,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/kBkY21779546278.png",
+    "image": "/images/products/mix-flower-64-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/kBkY21779546278.png",
-      "https://app-area.radianbd.com/productImages/1779546279lGfBq.png",
-      "https://app-area.radianbd.com/productImages/1779546282Mgz7A.png",
-      "https://app-area.radianbd.com/productImages/1779597980qQwQO.png"
+      "/images/products/mix-flower-64-1.png",
+      "/images/products/mix-flower-64-2.png",
+      "/images/products/mix-flower-64-3.png",
+      "/images/products/mix-flower-64-4.png"
     ],
     "description": "Shop our gorgeous pink lily and mixed rose stand bouquet. Artfully fanned in a premium white wrap with a gold satin bow. A perfect self-standing luxury floral gift.",
     "content": {
@@ -24871,12 +24871,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/niMJI1782375411.png",
+    "image": "/images/products/rose-77-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/niMJI1782375411.png",
-      "https://app-area.radianbd.com/productImages/1782375412fQFVh.png",
-      "https://app-area.radianbd.com/productImages/1782375413U6sMK.png",
-      "https://app-area.radianbd.com/productImages/1782375414tCWFd.png"
+      "/images/products/rose-77-1.png",
+      "/images/products/rose-77-2.png",
+      "/images/products/rose-77-3.png",
+      "/images/products/rose-77-4.png"
     ],
     "description": "Celebrate her with our grand 100 red rose stand bouquet. Featuring custom \"Mom\" lettering in white baby's breath and a luxurious white fanned wrap. Perfect for Mother's Day.",
     "content": {
@@ -25067,12 +25067,12 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/xjWsU1782384670.png",
+    "image": "/images/products/rose-76-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/xjWsU1782384670.png",
-      "https://app-area.radianbd.com/productImages/1782384671fwnk7.png",
-      "https://app-area.radianbd.com/productImages/1782384672UEXHo.png",
-      "https://app-area.radianbd.com/productImages/17823846733XzyV.png"
+      "/images/products/rose-76-1.png",
+      "/images/products/rose-76-2.png",
+      "/images/products/rose-76-3.png",
+      "/images/products/rose-76-4.png"
     ],
     "description": "Shop our grand 100-rose premium basket featuring a personalized \"MOM\" design in white roses over a red rose bed. Housed in a luxury black velvet basket.",
     "content": {
@@ -25251,13 +25251,13 @@ export const PRODUCTS: Product[] = [
     "rating": 0,
     "reviewCount": 0,
     "dhakaCityOnly": true,
-    "image": "https://app-area.radianbd.com/productImages/AXgWU1757567569.png",
+    "image": "/images/products/rose-15-1.png",
     "images": [
-      "https://app-area.radianbd.com/productImages/AXgWU1757567569.png",
-      "https://app-area.radianbd.com/productImages/1757567569hFrdq.png",
-      "https://app-area.radianbd.com/productImages/1757567569OHwZc.png",
-      "https://app-area.radianbd.com/productImages/1757567570a2JJv.png",
-      "https://app-area.radianbd.com/productImages/17575675709YbMV.png"
+      "/images/products/rose-15-1.png",
+      "/images/products/rose-15-2.png",
+      "/images/products/rose-15-3.png",
+      "/images/products/rose-15-4.png",
+      "/images/products/rose-15-5.png"
     ],
     "description": "Discover our exquisite bouquet collection — hand-crafted arrangements bursting with vibrant blooms. Ideal for birthdays, anniversaries, and heartfelt surprises, these elegant bouquets bring love, joy, and a touch of luxury to every moment.",
     "content": {

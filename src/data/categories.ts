@@ -52,7 +52,7 @@ export const CATEGORIES: Category[] = [
     "id": 6,
     "name": "Flowers",
     "slug": "flowers",
-    "image": "https://app-area.radianbd.com/category_images/gxYhb1753351799.png",
+    "image": "/images/categories/flowers.png",
     "parentSlug": null,
     "resultCount": 259,
     "type": "category"
@@ -79,7 +79,7 @@ export const CATEGORIES: Category[] = [
     "id": 9,
     "name": "Chocolate",
     "slug": "chocolate",
-    "image": "https://app-area.radianbd.com/category_images/PBpg21753458890.png",
+    "image": "/images/categories/chocolate.png",
     "parentSlug": null,
     "resultCount": 63,
     "type": "category"
@@ -592,7 +592,7 @@ export const CATEGORIES: Category[] = [
     "id": 66,
     "name": "Balloons",
     "slug": "balloons",
-    "image": "https://app-area.radianbd.com/category_images/1qe701753458919.png",
+    "image": "/images/categories/balloons.png",
     "parentSlug": null,
     "resultCount": 31,
     "type": "category"
@@ -817,7 +817,7 @@ export const CATEGORIES: Category[] = [
     "id": 91,
     "name": "Combos",
     "slug": "combos",
-    "image": "https://app-area.radianbd.com/category_images/GPtT71753458962.png",
+    "image": "/images/categories/combos.png",
     "parentSlug": null,
     "resultCount": 80,
     "type": "category"
@@ -952,7 +952,7 @@ export const CATEGORIES: Category[] = [
     "id": 106,
     "name": "Moments & Memories",
     "slug": "moments-memories",
-    "image": "https://app-area.radianbd.com/category_images/qCASg1753459133.png",
+    "image": "/images/categories/moments-memories.png",
     "parentSlug": null,
     "resultCount": 39,
     "type": "category"
@@ -1042,7 +1042,7 @@ export const CATEGORIES: Category[] = [
     "id": 116,
     "name": "Gifts",
     "slug": "gifts",
-    "image": "https://app-area.radianbd.com/category_images/CZfby1753459346.png",
+    "image": "/images/categories/gifts.png",
     "parentSlug": null,
     "resultCount": 34,
     "type": "category"

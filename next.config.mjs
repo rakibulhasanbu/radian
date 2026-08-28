@@ -1,10 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // All images are downloaded into public/images (wayfinder ticket 04) —
+  // no remote image hosts are needed.
   images: {
-    remotePatterns: [
-      { protocol: 'https', hostname: 'app-area.radianbd.com' },
-      { protocol: 'https', hostname: 'radianbd.com' },
-    ],
+    remotePatterns: [],
   },
 }
 

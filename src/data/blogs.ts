@@ -8,7 +8,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "title": "Top 7 Tips to Keep Your Fresh Flowers Last Longer at Home",
     "slug": "top-7-tips-to-keep-your-fresh-flowers-last-longer-at-home",
     "excerpt": "Always use clean water in your vase and change it every 2 days. Dirty water can breed bacteria that shorten flower life. Adding flower food or a teaspoon of sugar can also nourish the blooms.",
-    "image": "https://app-area.radianbd.com/blogImages/vmkCl1753260053.png",
+    "image": "/images/blog/top-7-tips-to-keep-your-fresh-flowers-last-longer-at-home.png",
     "date": "19 Aug, 2024",
     "content": {
       "type": "doc",
@@ -45,7 +45,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "title": "Why Same-Day Flower Delivery Makes Your Gifts Extra Special",
     "slug": "why-sameday-flower-delivery-makes-your-gifts-extra-special",
     "excerpt": "A gift is not just about the item itself but the moment it arrives. Receiving a fresh flower bouquet or a thoughtful gift combo exactly when it’s needed adds an emotional touch that leaves a lasting impression.",
-    "image": "https://app-area.radianbd.com/blogImages/f6JLx1753259419.png",
+    "image": "/images/blog/why-sameday-flower-delivery-makes-your-gifts-extra-special.png",
     "date": "19 Aug, 2024",
     "content": {
       "type": "doc",
@@ -82,7 +82,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "title": "5 Unique Gift Combo Ideas for Every Occasion: Flowers, Chocolates, and More",
     "slug": "5-unique-gift-combo-ideas-for-every-occasion-flowers-chocolates-and-more",
     "excerpt": "Finding the perfect gift can be a challenge, but combining thoughtful items into one beautiful package makes it easier and more special. At Radian Flower and Gift Shop, we offer unique gift combos that blend fresh flowers, chocolates, teddy",
-    "image": "https://app-area.radianbd.com/blogImages/lzKsK1753258509.png",
+    "image": "/images/blog/5-unique-gift-combo-ideas-for-every-occasion-flowers-chocola.png",
     "date": "19 Aug, 2024",
     "content": {
       "type": "doc",
@@ -119,7 +119,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "title": "Top 10 Popular Flowers and Their Meanings: Choose the Perfect Bouquet for Every Occasion",
     "slug": "top-10-popular-flowers-and-their-meanings-choose-the-perfect-bouquet-for-every-occasion",
     "excerpt": "Flowers have long been symbols of emotions and sentiments. Sending the right flowers can communicate love, friendship, gratitude, or sympathy without saying a word. Knowing the symbolism behind each flower ensures your gift sends the messag",
-    "image": "https://app-area.radianbd.com/blogImages/nrs3S1753258696.png",
+    "image": "/images/blog/top-10-popular-flowers-and-their-meanings-choose-the-perfect.png",
     "date": "09 Jul, 2025",
     "content": {
       "type": "doc",
@@ -156,7 +156,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "title": "How to Choose the Right Gift for Your Loved Ones",
     "slug": "how-to-choose-the-right-gift-for-your-loved-ones",
     "excerpt": "Finding the perfect gift can be a challenge, but combining thoughtful items into one beautiful package makes it easier and more special",
-    "image": "https://app-area.radianbd.com/blogImages/88KcZ1753258845.png",
+    "image": "/images/blog/how-to-choose-the-right-gift-for-your-loved-ones.png",
     "date": "22 Jul, 2025",
     "content": {
       "type": "doc",
@@ -193,7 +193,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "title": "How to Surprise Your Partner with Flowers: Tips for a Memorable Gift",
     "slug": "how-to-surprise-your-partner-with-flowers-tips-for-a-memorable-gift1753260487",
     "excerpt": "The best surprises come from knowing what your partner loves. Pay attention to their favorite flowers, colors, and styles. Whether it’s classic red roses symbolizing deep love or vibrant tulips that bring joy and energy, choosing flowers th",
-    "image": "https://app-area.radianbd.com/blogImages/20d5G1753260487.png",
+    "image": "/images/blog/how-to-surprise-your-partner-with-flowers-tips-for-a-memorab.png",
     "date": "23 Jul, 2025",
     "content": {
       "type": "doc",

@@ -29,7 +29,7 @@ export function Header({ onCartOpen, onMobileMenuOpen, onSearchOpen, cartCount =
             </button>
             <a href="/" className="flex items-center">
               <Image
-                src="https://app-area.radianbd.com/company_logo/gMVbz1752065174.webp"
+                src="/images/company/logo.webp"
                 alt="Radian"
                 width={130}
                 height={40}
