@@ -2,8 +2,8 @@
 
 Parent: map.md
 Type: wayfinder:prototype
-Status: open
-Assignee:
+Status: resolved
+Assignee: wayfinder
 Blocked-by: 03-decide-data-module-structure.md, 05-decide-route-architecture.md
 
 ## Question
@@ -22,3 +22,19 @@ So decide and build:
   visual-only with seeded items.
 
 Link the running pages as the asset.
+
+## Resolution
+
+Built and implemented. `pnpm build` green.
+
+- **No standalone `/cart` page** (matches the live site). Fleshed out the
+  existing offcanvas `CartSidebar.tsx`: line items with image, name (links to
+  PDP), qty +/- steppers, per-line total, remove button; subtotal; "Proceed to
+  Checkout" link to `/checkout`; empty state kept. Reads/writes the persisted
+  `cart` slice (`updateQuantity`, `removeItem`, `selectCartSubtotal`).
+- **`/checkout`** converted to a client page (auth gating stays out of scope).
+  Delivery details (name, phone, address, date, slot), payment-method radios
+  (bKash / Nagad / Card / COD), and an order summary built from the live cart
+  slice (line items, subtotal, flat ৳80 delivery, total). "Place Order" is
+  disabled on an empty cart and, on submit, swaps to a static
+  "order has been placed" confirmation (no backend).

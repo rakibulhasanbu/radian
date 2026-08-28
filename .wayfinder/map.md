@@ -42,13 +42,17 @@ behaviour across mobile/tablet/desktop breakpoints.
 
 - [Decide static pages scope and content source](tickets/09-decide-static-pages-scope.md): CMS pages (`/page/*`, 5) scraped verbatim → TipTap JSON in `src/data/pages.ts`, rendered via `<RichText>` (scraper extended). `/contact` from `FOOTER_CONTACT` + form; `/faq` = 14 live items in a `<details>` accordion; `/blogs` + `/blog/details/[slug]` = 6 posts, full bodies; `/track/order` + `/wishlist` = static shells. Added `@tailwindcss/typography`. Build green.
 
+- [Prototype the category listing page](tickets/06-prototype-category-listing-page.md): `/category/[slug]` server page → client `CategoryBrowser` island (`src/components/shop/`). Interactive client-side over the in-memory product array: sort (latest/oldest/price), per-page (16/20/24/36), numbered pagination, max-price cap, "Showing X-Y of N". Brand/flag filters dropped (not in data); subcategories render as nav links. Reuses `ProductCard`.
+- [Prototype the product detail page](tickets/07-prototype-product-detail-page.md): `/product/[slug]` server page + `src/components/shop/` client islands — `product-gallery` (thumb switcher), `product-purchase` (qty stepper + add-to-cart + WhatsApp/call), `product-tabs` (Specification/Description/Reviews). Related rail via `getProductsByCategory`. Add-to-cart mutates redux-persist; delivery-date/gift options dropped (no model).
+- [Prototype the cart and checkout pages](tickets/08-prototype-cart-and-checkout.md): no standalone `/cart` (matches live). `CartSidebar` fleshed out — line items, qty steppers, remove, subtotal, "Proceed to Checkout" — reads/writes persisted `cart` slice. `/checkout` now a client page: delivery form + payment radios + live order summary (subtotal + flat ৳80 delivery); "Place Order" disabled on empty cart, submits to a static confirmation. New `src/components/shop/add-to-cart-button.tsx` shared. Build green.
+
 ## Not yet specified
 
 - Image handling in components: `next/image` vs plain `<img>`, static import
   from `src/assets/images` vs `/public`, optimization/sizing, responsive
   `srcset` (resolved in principle by ticket 04; exact per-component approach TBD).
-- Interactivity depth: does add-to-cart / wishlist / cart sidebar actually mutate
-  redux-persist state, or is it visual-only?
+- Interactivity depth: add-to-cart + cart drawer + checkout summary now mutate
+  redux-persist state (tickets 06–08); wishlist is still a visual-only shell.
 - Currency/number formatting (৳), any i18n.
 - Carousel/animation fidelity vs the live site (hero slider, testimonials, product rails).
 - SEO long-form content + FAQ accordion on the homepage — reproduce verbatim or summarise?

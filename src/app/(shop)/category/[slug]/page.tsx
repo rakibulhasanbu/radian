@@ -2,7 +2,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 
 import { CATEGORIES, getCategoryBySlug, getProductsByCategory } from "@/data/data"
-import { ProductCard } from "@/components/home/ui/ProductCard"
+import { CategoryBrowser } from "@/components/shop/category-browser"
 
 export function generateStaticParams() {
   return CATEGORIES.map((c) => ({ slug: c.slug }))
@@ -18,6 +18,9 @@ export default async function CategoryPage({
   if (!category) notFound()
 
   const products = getProductsByCategory(category.name)
+  const subcategories = CATEGORIES.filter(
+    (c) => c.parentSlug === category.slug && c.type === "category",
+  )
 
   return (
     <div className="mx-auto max-w-[1320px] px-4 py-6">
@@ -29,22 +32,13 @@ export default async function CategoryPage({
         <span className="text-[#222831]">{category.name}</span>
       </nav>
 
-      <h1 className="mb-1 text-2xl font-semibold text-[#222831]">{category.name}</h1>
-      <p className="mb-6 text-sm text-[#666]">
-        Showing {products.length} of {category.resultCount} results
-      </p>
+      <h1 className="mb-5 text-2xl font-semibold text-[#222831]">{category.name}</h1>
 
-      {products.length === 0 ? (
-        <p className="py-16 text-center text-[#666]">
-          No products in this category yet.
-        </p>
-      ) : (
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-          {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-      )}
+      <CategoryBrowser
+        products={products}
+        subcategories={subcategories}
+        totalCount={products.length || category.resultCount}
+      />
     </div>
   )
 }
