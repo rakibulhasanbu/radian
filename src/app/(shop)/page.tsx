@@ -2,9 +2,9 @@ import {
   BANNERS,
   BANNER_GRID_ITEMS,
   BLOG_POSTS,
-  CATEGORIES,
+  GIFT_FOR_CARDS,
+  OCCASION_CARDS,
   PRODUCTS,
-  ROUND_CATEGORIES,
   SUB_CATEGORIES,
   TESTIMONIALS,
 } from "@/data/data"
@@ -23,8 +23,8 @@ export default function HomePage() {
   return (
     <>
       <HeroSlider banners={BANNERS} />
-      <CategoryStyle1 categories={CATEGORIES} />
-      <CategoryRound categories={ROUND_CATEGORIES} />
+      <CategoryStyle1 cards={OCCASION_CARDS} />
+      <CategoryRound cards={GIFT_FOR_CARDS} />
       <ProductSection products={PRODUCTS} />
       <CategoryList subCategories={SUB_CATEGORIES} />
       <BannerGrid banners={BANNER_GRID_ITEMS} />

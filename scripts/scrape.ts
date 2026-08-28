@@ -721,25 +721,16 @@ export const SUB_CATEGORIES: SubCategory[] = ${j(subCats)}
   const gridItems = home.heroBanners
     .filter((b) => b.href.includes("/category/"))
     .map((b, i) => ({ id: i + 1, src: b.src, alt: b.alt || "", href: b.href }))
-  const roundCats = home.occasionCards.map((c, i) => ({
-    id: i + 1,
-    name: c.label,
-    image: c.image,
-    slug: c.slug,
-  }))
   writeData(
     "banners.ts",
     `${banner}
-import type { Banner, BannerGridItem, RoundCategory } from "./types"
+import type { Banner, BannerGridItem } from "./types"
 
 /** Homepage hero slider. */
 export const BANNERS: Banner[] = ${j(heroBanners.length ? heroBanners : [{ id: 1, src: "", alt: "", href: "/" }])}
 
 /** Secondary banner grid. */
 export const BANNER_GRID_ITEMS: BannerGridItem[] = ${j(gridItems)}
-
-/** Round "shop by occasion" category row. */
-export const ROUND_CATEGORIES: RoundCategory[] = ${j(roundCats)}
 `,
   )
 

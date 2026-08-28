@@ -49,12 +49,7 @@ behaviour across mobile/tablet/desktop breakpoints.
 
 - [Prototype the cart and checkout pages](tickets/08-prototype-cart-and-checkout.md): no standalone `/cart` (matches live). `CartSidebar` fleshed out — line items, qty steppers, remove, subtotal, "Proceed to Checkout" — reads/writes persisted `cart` slice. `/checkout` now a client page: delivery form + payment radios + live order summary (subtotal + flat ৳80 delivery); "Place Order" disabled on empty cart, submits to a static confirmation. New `src/components/shop/add-to-cart-button.tsx` shared. Build green.
 
-## Open follow-ups
-
-- [Fix mis-scraped "Shop by Occasion" cards](tickets/12-fix-occasion-cards-data.md):
-  `OCCASION_CARDS` in `src/data/home.ts` holds nav-tab labels + a placeholder
-  image instead of real occasions. Layout is fine; scraper selector bug. Found
-  in the ticket-10 visual pass.
+- [Fix homepage occasion / recipient card wiring](tickets/12-fix-occasion-cards-data.md): `page.tsx` (ticket-05 refactor) passed `CATEGORIES` (167 nav entries) into "Shop by Occasion" and a stopgap `ROUND_CATEGORIES` into "Popular Categories". Rewired to `OCCASION_CARDS` (4 occasions) + `GIFT_FOR_CARDS` (11 recipient photos, = live "Gift For Everyone"); `CategoryStyle1`/`CategoryRound` retyped; deleted dead `ROUND_CATEGORIES` + `RoundCategory`. `home.ts` data was already correct. Found in the ticket-10 visual pass. Build/checks green.
 
 ## Not yet specified
 

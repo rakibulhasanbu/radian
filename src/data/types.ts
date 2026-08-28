@@ -145,6 +145,5 @@ export type PaymentIcon = { id: number; src: string; alt: string }
 /* ------------------------------------------------- legacy view aliases ---- */
 /* Used by the existing homepage components; kept until those are refactored. */
 
-export type RoundCategory = { id: number; name: string; image: string; slug: string }
 export type BannerGridItem = Banner
 export type SubCategory = { id: number; name: string; slug: string }
