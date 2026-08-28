@@ -3,13 +3,13 @@
 import { useRef } from "react"
 import Image from "next/image"
 import { ChevronLeft, ChevronRight } from "lucide-react"
-import type { GiftForCard } from "@/data/data"
+import type { OccasionCard } from "@/data/data"
 
 /**
  * "Shop By Occasions & Relationss" — arched portrait cards in a horizontal
  * carousel with side arrows, mirroring the live radianbd.com homepage.
  */
-export function OccasionRelations({ cards }: { cards: GiftForCard[] }) {
+export function OccasionRelations({ cards }: { cards: OccasionCard[] }) {
   const trackRef = useRef<HTMLDivElement>(null)
 
   const scrollBy = (dir: 1 | -1) => {

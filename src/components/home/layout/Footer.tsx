@@ -1,5 +1,6 @@
 import Image from "next/image"
 import { MapPin, Phone, Mail, Facebook, Instagram, Twitter } from "lucide-react"
+import { PAYMENT_ICONS } from "@/data/data"
 import { NewsletterForm } from "../ui/NewsletterForm"
 
 export function Footer() {
@@ -121,6 +122,20 @@ export function Footer() {
             <p className="text-sm text-gray-400 mb-1">Don&apos;t worry, we won&apos;t spam you!</p>
             <NewsletterForm />
           </div>
+        </div>
+
+        {/* Payment methods */}
+        <div className="flex flex-wrap items-center justify-center gap-2 pt-6">
+          {PAYMENT_ICONS.map((icon) => (
+            <Image
+              key={icon.id}
+              src={icon.src}
+              alt={icon.alt}
+              width={640}
+              height={40}
+              className="h-8 w-auto rounded bg-white px-2 py-1 object-contain"
+            />
+          ))}
         </div>
 
         {/* Bottom bar */}

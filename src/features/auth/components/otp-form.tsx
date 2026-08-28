@@ -115,9 +115,11 @@ const OTPVerifyForm = () => {
     };
 
     return (
-        <form onSubmit={ form.handleSubmit(handleSubmit) }>
+        <form onSubmit={ form.handleSubmit(handleSubmit) } className="mx-auto max-w-md">
             <FieldGroup>
-                <Logo />
+                <div className="flex justify-center">
+                    <Logo />
+                </div>
 
                 <div className="space-y-1">
                     <h1 className="text-2xl font-semibold">Verification Code</h1>

@@ -142,6 +142,23 @@ export type OccasionCard = { id: number; label: string; slug: string; image: str
 export type GiftForCard = { id: number; label: string; slug: string; image: string }
 export type PaymentIcon = { id: number; src: string; alt: string }
 
+/** Hero trust strip item — icon key resolves to a Lucide icon in the view. */
+export type HeroBadge = {
+  id: number
+  /** lucide icon key: "flower" | "truck" | "shield" | "heart" */
+  icon: "flower" | "truck" | "shield" | "heart"
+  title: string
+}
+
+/** "Shop by category" showcase block — image + heading + sub-category links. */
+export type CategoryShowcaseItem = {
+  id: number
+  label: string
+  slug: string
+  image: string
+  links: { label: string; slug: string }[]
+}
+
 /* ------------------------------------------------- legacy view aliases ---- */
 /* Used by the existing homepage components; kept until those are refactored. */
 

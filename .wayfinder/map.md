@@ -47,6 +47,37 @@ behaviour across mobile/tablet/desktop breakpoints.
 - [Download all live images into the repo](tickets/04-download-images-to-assets.md): images live in `public/images/**` referenced by root-relative `/images/...` strings (not `src/assets` + import). `scripts/localize-images.py` (`pnpm localize-images`, chained into `pnpm scrape`) downloads every manifest + `src/`-referenced CDN URL and rewrites all data files + component literals. Fixed a dead payment-strip URL. `next.config.mjs` `remotePatterns` emptied. Final: **647 files, 339 MB** (`public/images/products` = 333 MB). No `app-area.radianbd.com` image URL remains in `src/` except `_image-manifest.json` (the mapping record).
 - [Define the test plan](tickets/10-define-test-plan.md): `.wayfinder/test-plan.md` — 3 axes. Axis 1 (data/correctness) automated + blocking: `pnpm typecheck` / `lint` (6 pre-existing baseline errors) / `build` / new **`pnpm check:data`** (`scripts/check-data.ts` — slug uniqueness+resolution, `generateStaticParams` parity, no remote image URLs, `/images/*` files exist, per-category coverage). Axes 2 (visual parity vs live, `playwright-cli`, 375/768/1024/1440) + 3 (responsive) are manual with a 12-row page matrix/checklist. **First full pass run 2026-08-28** (`.wayfinder/test-plan.md` Run log): axis 1 green; axis 3 found + fixed 2 shared-chrome horizontal-overflow bugs (Header logo width, footer newsletter `min-w-0`) — re-run 0px overflow on all 44 cells; axis 2 spot-checked home/category/product — layout parity good, one data defect filed as ticket 12.
 
+- Homepage visual-parity pass 2 (2026-08-28, from a second live-screenshot review):
+  [13 — "Best Selling" rail](tickets/13-homepage-best-selling-rail-two-rows.md)
+  `ProductSection` now renders `PRODUCT_RAILS[0]` (10 slugs / 2 rows), heading +
+  "View All" → `/category/best-selling`, no longer dumps all `PRODUCTS`;
+  [14 — "Shop By Category"](tickets/14-category-showcase-match-live-layout.md)
+  `CategoryShowcase` rebuilt to the live layout (grey panel, edge-bleed image,
+  row-alternating side, plain links); `BannerGrid` + `CategoryList` deleted;
+  [15 — cart tab](tickets/15-sticky-floating-cart-tab.md) new right-edge pinned
+  `CartTab` ("N Items") in `ShopShell`;
+  [16 — "Gift For Everyone"](tickets/16-gift-for-everyone-arched-cards.md)
+  bordered arched cards w/ enclosed label + solid-purple arrows (was bare circles);
+  [17 — sticky navbar](tickets/17-sticky-condensed-navbar-on-scroll.md) `Header`
+  collapses to a condensed single row past `scrollY > 100`, mega-menu preserved.
+  All: typecheck / lint (baseline 6) / build / check:data green.
+- [Auth pages visual parity](tickets/18-auth-pages-visual-parity.md): the
+  `src/features/auth/**` SaaS starter scaffold (blue "Join the Elite 1%" split,
+  `LOGO` text, generic copy) is replaced with radianbd.com's centered-card
+  look — `AuthWrapper` = centered white card on `--radian-bg` + "Back to
+  homepage"; `Logo` renders `logo.webp`; `SignInForm` ("Welcome Back!" +
+  phone/Send-OTP + OR + email/password + Remember me + Forgotten password +
+  purple Login + Google + "Register account"); `SignUpForm` ("Create New
+  Account" + confirm-password); schemas gained `phone?`/`rememberMe?`/
+  `confirmPassword`. New helpers `auth-divider`, `google-button`,
+  helpers. "Send OTP" + Google are **presentational only** — no OTP/OAuth
+  backend in this clone. Routes stay `/auth/*`. **Rev 1**: first pass was a
+  narrow shadcn card ("AI slop"); redone from the live screenshot as a wide
+  two-panel layout (mobile-OTP panel | credentials panel + circular OR divider)
+  inside a `max-w-5xl` card, and `/auth/*` now renders inside `ShopShell`
+  (new `src/app/auth/layout.tsx`) so the storefront chrome shows. Shared
+  `auth-shell.tsx` holds `AuthHeader` / `AuthPanel` / `OrDivider` / `IconInput` /
+  `SocialFooter`.
 - [Prototype the cart and checkout pages](tickets/08-prototype-cart-and-checkout.md): no standalone `/cart` (matches live). `CartSidebar` fleshed out — line items, qty steppers, remove, subtotal, "Proceed to Checkout" — reads/writes persisted `cart` slice. `/checkout` now a client page: delivery form + payment radios + live order summary (subtotal + flat ৳80 delivery); "Place Order" disabled on empty cart, submits to a static confirmation. New `src/components/shop/add-to-cart-button.tsx` shared. Build green.
 
 - [Fix homepage occasion / recipient card wiring](tickets/12-fix-occasion-cards-data.md): `page.tsx` (ticket-05 refactor) passed `CATEGORIES` (167 nav entries) into "Shop by Occasion" and a stopgap `ROUND_CATEGORIES` into "Popular Categories". Rewired to `OCCASION_CARDS` (4 occasions) + `GIFT_FOR_CARDS` (11 recipient photos, = live "Gift For Everyone"); `CategoryStyle1`/`CategoryRound` retyped; deleted dead `ROUND_CATEGORIES` + `RoundCategory`. `home.ts` data was already correct. Found in the ticket-10 visual pass. Build/checks green.

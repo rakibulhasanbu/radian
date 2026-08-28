@@ -1,48 +1,42 @@
 "use client";
 
-import Link from "next/link";
 import { useState, useTransition } from "react";
+import { AtSign, Lock, Smartphone, User } from "lucide-react";
+import { useForm } from "react-hook-form";
+import { z } from "zod";
+import { zodResolver } from "@hookform/resolvers/zod";
 
+import { CustomButton } from "@/components/custom-ui/custom-button";
 import { CustomFormError } from "@/components/custom-ui/custom-form-error";
-import { CustomFormInput } from "@/components/custom-ui/custom-form-input";
 import { registerAction } from "@/features/auth/actions";
 import { useAuthSuccess } from "@/features/auth/hooks/use-auth-utils";
 import { signUpFormSchema } from "@/features/auth/schemas";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { useForm } from "react-hook-form";
-import { z } from "zod";
 
-import { CustomButton } from "@/components/custom-ui/custom-button";
-import { Logo } from "@/components/shared/logo";
-import { FieldGroup } from "@/components/ui/field";
+import { AuthHeader, AuthPanel, IconInput, OrDivider, SocialFooter } from "./auth-shell";
 
-type formValues = z.infer<typeof signUpFormSchema>;
+type FormValues = z.infer<typeof signUpFormSchema>;
 
 export const SignUpForm = () => {
-    const form = useForm<formValues>({
+    const {
+        register,
+        handleSubmit,
+        formState: { errors },
+    } = useForm<FormValues>({
         resolver: zodResolver(signUpFormSchema),
-        defaultValues: {
-            name: "",
-            email: "",
-            password: "",
-        },
+        defaultValues: { name: "", phone: "", email: "", password: "", confirmPassword: "" },
     });
 
     const [ error, setError ] = useState<string | null>(null);
     const [ isPending, startTransition ] = useTransition();
-
     const onSuccess = useAuthSuccess();
 
-    const onSubmit = (data: formValues) => {
+    const onSubmit = (data: FormValues) => {
         startTransition(async () => {
-            const response = await registerAction(
-                {
-                    name: data.name.trim(),
-                    email: data.email.trim(),
-                    password: data.password.trim(),
-                }
-            );
-
+            const response = await registerAction({
+                name: data.name.trim(),
+                email: data.email.trim(),
+                password: data.password.trim(),
+            });
             if (response.status === "success") {
                 onSuccess({
                     accessToken: response.data.accessToken,
@@ -57,63 +51,83 @@ export const SignUpForm = () => {
     };
 
     return (
-        <form onSubmit={ form.handleSubmit(onSubmit) }>
-            <FieldGroup>
-                <div className="grid gap-6">
+        <>
+            <AuthHeader title="Create New Account" subtitle="Register to get started" />
 
-                    <Logo />
+            <div className="mt-8 grid gap-4 md:grid-cols-[1fr_auto_1fr] md:gap-0">
+                <AuthPanel title="Register With Mobile Number">
+                    <IconInput
+                        icon={Smartphone}
+                        type="tel"
+                        inputMode="tel"
+                        placeholder="01XXXXXXXXX"
+                        aria-label="Mobile number"
+                        {...register("phone")}
+                    />
+                    <CustomButton
+                        type="button"
+                        className="h-12 w-full rounded-lg bg-radian-primary text-white hover:bg-[#5c1a7d]"
+                    >
+                        Send OTP
+                    </CustomButton>
+                </AuthPanel>
 
-                    <div className="space-y-1">
-                        <h1 className="text-2xl font-semibold">Create an Account</h1>
-                        <p className="text-sm text-muted-foreground">Create an account to get started</p>
-                    </div>
+                <OrDivider />
 
-                    <div className="grid gap-4">
-                        <CustomFormInput
-                            name="name"
-                            label="Name"
-                            placeholder="Enter your name"
+                <AuthPanel title="Register With Credentials">
+                    <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
+                        <IconInput
+                            icon={User}
                             type="text"
-                            control={ form.control }
-                            required
+                            placeholder="Full name"
+                            aria-label="Full name"
+                            error={errors.name?.message}
+                            {...register("name")}
                         />
-
-                        <CustomFormInput
-                            name="email"
-                            label="Email"
-                            placeholder="Enter your email"
+                        <IconInput
+                            icon={AtSign}
                             type="email"
-                            control={ form.control }
-                            required
+                            placeholder="Email address"
+                            aria-label="Email address"
+                            error={errors.email?.message}
+                            {...register("email")}
+                        />
+                        <IconInput
+                            icon={Lock}
+                            isPassword
+                            placeholder="Password"
+                            aria-label="Password"
+                            error={errors.password?.message}
+                            {...register("password")}
+                        />
+                        <IconInput
+                            icon={Lock}
+                            isPassword
+                            placeholder="Confirm password"
+                            aria-label="Confirm password"
+                            error={errors.confirmPassword?.message}
+                            {...register("confirmPassword")}
                         />
 
-                        <CustomFormInput
-                            name="password"
-                            label="Password"
-                            placeholder="********"
-                            type="password"
-                            control={ form.control }
-                            required
-                        />
+                        <CustomFormError message={error || undefined} />
 
-                        <CustomFormError message={ error || undefined } />
-
-                        <CustomButton type="submit" className="w-full cursor-pointer" isLoading={ isPending }>
-                            Sign Up
-                        </CustomButton>
-                    </div>
-
-                    <div className="text-center text-sm">
-                        Already have an account?{ " " }
-                        <Link
-                            href="/auth/sign-in"
-                            className="text-primary/80 hover:text-primary pl-1 underline underline-offset-4"
+                        <CustomButton
+                            type="submit"
+                            isLoading={isPending}
+                            className="h-12 w-full rounded-lg bg-radian-primary text-white hover:bg-[#5c1a7d]"
                         >
-                            Sign In
-                        </Link>
-                    </div>
-                </div>
-            </FieldGroup>
-        </form>
+                            Create Account
+                        </CustomButton>
+                    </form>
+                </AuthPanel>
+            </div>
+
+            <SocialFooter
+                verb="signup"
+                prompt="Already have an account?"
+                linkLabel="Sign in"
+                linkHref="/auth/sign-in"
+            />
+        </>
     );
 };

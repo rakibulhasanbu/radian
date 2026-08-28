@@ -33,7 +33,7 @@ export const ForgotForm = () => {
     }
 
     return (
-        <form onSubmit={ form.handleSubmit(onSubmit) }>
+        <form onSubmit={ form.handleSubmit(onSubmit) } className="mx-auto max-w-md">
             <FieldGroup>
                 <div className="grid gap-2">
                     <CustomFormInput

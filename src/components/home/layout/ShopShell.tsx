@@ -13,6 +13,7 @@ import {
 
 import { ScrollToTop } from "../ui/ScrollToTop"
 import { FloatingButtons } from "../ui/FloatingButtons"
+import { CartTab } from "../ui/CartTab"
 import { CartSidebar } from "./CartSidebar"
 import { Footer } from "./Footer"
 import { Header } from "./Header"
@@ -54,6 +55,7 @@ export function ShopShell({ children }: { children: React.ReactNode }) {
         onMenuOpen={() => dispatch(openMobileMenu())}
       />
 
+      <CartTab count={cartCount} onOpen={() => dispatch(openCart())} />
       <FloatingButtons />
       <ScrollToTop />
     </div>

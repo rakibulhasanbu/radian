@@ -1,39 +1,39 @@
 "use client";
 
-import Link from "next/link";
 import { useState, useTransition } from "react";
+import Link from "next/link";
+import { Lock, Smartphone, User } from "lucide-react";
+import { useForm } from "react-hook-form";
+import { z } from "zod";
+import { zodResolver } from "@hookform/resolvers/zod";
 
+import { CustomButton } from "@/components/custom-ui/custom-button";
 import { CustomFormError } from "@/components/custom-ui/custom-form-error";
-import { CustomFormInput } from "@/components/custom-ui/custom-form-input";
 import { loginAction } from "@/features/auth/actions";
 import { useAuthSuccess } from "@/features/auth/hooks/use-auth-utils";
 import { signInFormSchema } from "@/features/auth/schemas";
-import { zodResolver } from "@hookform/resolvers/zod";
-import { useForm } from "react-hook-form";
-import { z } from "zod";
 
-import { CustomButton } from "@/components/custom-ui/custom-button";
-import { Logo } from "@/components/shared/logo";
-import { FieldGroup } from "@/components/ui/field";
+import { AuthHeader, AuthPanel, IconInput, OrDivider, SocialFooter } from "./auth-shell";
+
+type FormValues = z.infer<typeof signInFormSchema>;
 
 export const SignInForm = () => {
-    const form = useForm<z.infer<typeof signInFormSchema>>({
+    const {
+        register,
+        handleSubmit,
+        formState: { errors },
+    } = useForm<FormValues>({
         resolver: zodResolver(signInFormSchema),
-        defaultValues: {
-            email: "",
-            password: "",
-        },
+        defaultValues: { phone: "", email: "", password: "", rememberMe: false },
     });
 
     const [ error, setError ] = useState<string | null>(null);
     const [ isPending, startTransition ] = useTransition();
-
     const onSuccess = useAuthSuccess();
 
-    const onSubmit = (data: z.infer<typeof signInFormSchema>) => {
+    const onSubmit = (data: FormValues) => {
         startTransition(async () => {
             const response = await loginAction(data.email.trim(), data.password.trim());
-
             if (response.status === "success") {
                 onSuccess({
                     accessToken: response.data.accessToken,
@@ -47,60 +47,84 @@ export const SignInForm = () => {
     };
 
     return (
-        <form onSubmit={ form.handleSubmit(onSubmit) }>
-            <FieldGroup>
-                <div className="grid gap-6">
-                    <Logo />
+        <>
+            <AuthHeader title="Welcome Back!" subtitle="Access your account securely" />
 
-                    <div className="space-y-1">
-                        <h1 className="text-2xl font-semibold">Welcome Back</h1>
-                        <p className="text-sm text-muted-foreground">Sign in to your account to continue</p>
-                    </div>
+            <div className="mt-8 grid gap-4 md:grid-cols-[1fr_auto_1fr] md:gap-0">
+                <AuthPanel title="Login With Mobile Number">
+                    <IconInput
+                        icon={Smartphone}
+                        type="tel"
+                        inputMode="tel"
+                        placeholder="01XXXXXXXXX"
+                        aria-label="Mobile number"
+                        {...register("phone")}
+                    />
+                    <CustomButton
+                        type="button"
+                        className="h-12 w-full rounded-lg bg-radian-primary text-white hover:bg-[#5c1a7d]"
+                    >
+                        Send OTP
+                    </CustomButton>
+                </AuthPanel>
 
-                    <div className="grid gap-4">
-                        <CustomFormInput
-                            name="email"
-                            label="Email"
-                            placeholder="m@example.com"
-                            type="email"
-                            control={ form.control }
-                            required
+                <OrDivider />
+
+                <AuthPanel title="Login With Credentials">
+                    <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
+                        <IconInput
+                            icon={User}
+                            type="text"
+                            placeholder="Email or phone number"
+                            aria-label="Email or phone number"
+                            error={errors.email?.message}
+                            {...register("email")}
                         />
-                        <CustomFormInput
-                            name="password"
-                            label="Password"
-                            placeholder="********"
-                            type="password"
-                            control={ form.control }
-                            required
+                        <IconInput
+                            icon={Lock}
+                            isPassword
+                            placeholder="Password"
+                            aria-label="Password"
+                            error={errors.password?.message}
+                            {...register("password")}
                         />
-                        <div className="flex items-center justify-end text-blue-500">
+
+                        <div className="flex items-center justify-between text-sm">
+                            <label className="flex items-center gap-2 text-radian-paragraph">
+                                <input
+                                    type="checkbox"
+                                    className="size-4 rounded border-[#cccccc] accent-[#470063]"
+                                    {...register("rememberMe")}
+                                />
+                                Remember me
+                            </label>
                             <Link
                                 href="/auth/forgot-password"
-                                className="ml-auto font-medium text-sm underline-offset-4 hover:underline"
+                                className="font-medium text-radian-primary underline underline-offset-2"
                             >
-                                Forgot your password?
+                                Forgotten password?
                             </Link>
                         </div>
 
-                        <CustomFormError message={ error || undefined } />
+                        <CustomFormError message={error || undefined} />
 
-                        <CustomButton type="submit" className="w-full" isLoading={ isPending }>
-                            Sign In
-                        </CustomButton>
-                    </div>
-
-                    <div className="text-center text-sm">
-                        Don&apos;t have an account?{ " " }
-                        <Link
-                            href="/auth/sign-up"
-                            className="hover:text-primary text-primary/80 pl-1 underline underline-offset-4"
+                        <CustomButton
+                            type="submit"
+                            isLoading={isPending}
+                            className="h-12 w-full rounded-lg bg-radian-primary text-white hover:bg-[#5c1a7d]"
                         >
-                            Sign Up
-                        </Link>
-                    </div>
-                </div>
-            </FieldGroup>
-        </form>
+                            Login
+                        </CustomButton>
+                    </form>
+                </AuthPanel>
+            </div>
+
+            <SocialFooter
+                verb="signin"
+                prompt="Don't have any account?"
+                linkLabel="Register account"
+                linkHref="/auth/sign-up"
+            />
+        </>
     );
 };
