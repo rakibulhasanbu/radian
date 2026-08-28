@@ -91,6 +91,34 @@ to the page's components or data.
 | Track order | `/track/order` | | | | |
 | Wishlist | `/wishlist` | | | | |
 
+## Run log
+
+### 2026-08-28 — first full pass (playwright-cli, Chromium)
+
+**Axis 1 (data):** `pnpm check:data` ✅ · `pnpm build` ✅ (390 pages) ·
+`pnpm lint` ✅ (6 baseline errors, no regression).
+
+**Axis 3 (responsive):** horizontal-overflow sweep, 11 pages × {375,768,1024,1440}.
+- First run: **every page overflowed** — 68px@375 / 164px@1024 / 33px@1440.
+  Two shared-chrome bugs found & fixed:
+  - `Header` logo `<img h-10 w-auto>` rendered 223px wide (wide wordmark) →
+    capped `h-8 max-w-[130px] sm:h-10 sm:max-w-none`.
+  - `NewsletterForm` footer `<input>` missing `min-w-0` → text-input intrinsic
+    min-width blew out the `lg:grid-cols-5` footer.
+- Re-run: **0px overflow on all 44 cells.** ✅ No console errors on any page.
+
+**Axis 2 (visual):** spot-checked home / category / product at 375 + 1440 vs
+`radianbd.com`. Layout parity good — hero, occasion strip, popular-categories,
+product rails, category sidebar + filters + pagination, product gallery/tabs all
+present and correctly placed; brand tokens match.
+- ⚠️ **Known data defect (not layout):** homepage "Shop by Occasion" strip shows
+  wrong labels ("Home / Tranding / Recommended / Best Selling"×3) and a repeated
+  placeholder image — `OCCASION_CARDS` in `src/data/home.ts` was mis-scraped.
+  Tracked as a ticket-11 follow-up, not a template bug.
+
+Remaining matrix rows (blog list/detail, CMS, contact, faq, track-order,
+wishlist, cart drawer): responsive ✅ (covered by the sweep); visual review pending.
+
 ## Definition of done for the clone
 
 - Section 1 fully green in CI-equivalent local run.

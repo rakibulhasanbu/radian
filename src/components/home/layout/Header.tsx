@@ -33,7 +33,7 @@ export function Header({ onCartOpen, onMobileMenuOpen, onSearchOpen, cartCount =
                 alt="Radian"
                 width={130}
                 height={40}
-                className="h-10 w-auto object-contain"
+                className="h-8 w-auto max-w-[130px] object-contain sm:h-10 sm:max-w-none"
                 priority
               />
             </a>

@@ -37,3 +37,9 @@ next-env.d.ts
 
 # scraper HTML cache (ticket 11)
 .scrape-cache/
+
+# playwright-cli working dir
+.playwright-cli/
+
+# wayfinder visual-test captures (regenerable, see .wayfinder/test-plan.md)
+.wayfinder/visual/

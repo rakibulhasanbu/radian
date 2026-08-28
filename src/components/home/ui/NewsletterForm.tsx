@@ -31,7 +31,7 @@ export function NewsletterForm() {
         onChange={(e) => setEmail(e.target.value)}
         placeholder="Type Your E-mail"
         required
-        className="flex-1 h-10 px-4 rounded-full border border-white/20 bg-white/10 text-white placeholder:text-white/50 text-sm focus:outline-none focus:border-[#ce43ec] transition-colors"
+        className="h-10 min-w-0 flex-1 rounded-full border border-white/20 bg-white/10 px-4 text-sm text-white placeholder:text-white/50 transition-colors focus:border-[#ce43ec] focus:outline-none"
       />
       <button
         type="submit"
