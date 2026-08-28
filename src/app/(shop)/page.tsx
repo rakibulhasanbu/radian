@@ -2,8 +2,8 @@ import {
   BANNERS,
   BANNER_GRID_ITEMS,
   BLOG_POSTS,
+  FEATURED_CATEGORIES,
   GIFT_FOR_CARDS,
-  OCCASION_CARDS,
   PRODUCTS,
   SUB_CATEGORIES,
   TESTIMONIALS,
@@ -12,8 +12,8 @@ import {
 import { BannerGrid } from "@/components/home/sections/BannerGrid"
 import { BlogSection } from "@/components/home/sections/BlogSection"
 import { CategoryList } from "@/components/home/sections/CategoryList"
-import { CategoryRound } from "@/components/home/sections/CategoryRound"
-import { CategoryStyle1 } from "@/components/home/sections/CategoryStyle1"
+import { FeaturedCategories } from "@/components/home/sections/FeaturedCategories"
+import { OccasionRelations } from "@/components/home/sections/OccasionRelations"
 import { HeroSlider } from "@/components/home/sections/HeroSlider"
 import { ProductSection } from "@/components/home/sections/ProductSection"
 import { SeoContent } from "@/components/home/sections/SeoContent"
@@ -23,8 +23,8 @@ export default function HomePage() {
   return (
     <>
       <HeroSlider banners={BANNERS} />
-      <CategoryStyle1 cards={OCCASION_CARDS} />
-      <CategoryRound cards={GIFT_FOR_CARDS} />
+      <FeaturedCategories cards={FEATURED_CATEGORIES} />
+      <OccasionRelations cards={GIFT_FOR_CARDS} />
       <ProductSection products={PRODUCTS} />
       <CategoryList subCategories={SUB_CATEGORIES} />
       <BannerGrid banners={BANNER_GRID_ITEMS} />

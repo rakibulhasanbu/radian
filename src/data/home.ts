@@ -29,6 +29,18 @@ export const OCCASION_CARDS: OccasionCard[] = [
   }
 ]
 
+/** Homepage "Featured Categories" strip — mirrors the live radianbd.com grid. */
+export const FEATURED_CATEGORIES: OccasionCard[] = [
+  { "id": 1, "label": "Mother's Day", "slug": "mothers-day", "image": "/images/gift-for/mother.jpg" },
+  { "id": 2, "label": "Valentine's Day", "slug": "valentines-day", "image": "/images/occasions/for-her.jpg" },
+  { "id": 3, "label": "Flowers", "slug": "flowers", "image": "/images/categories/flowers.png" },
+  { "id": 4, "label": "Chocolate", "slug": "chocolate", "image": "/images/categories/chocolate.png" },
+  { "id": 5, "label": "Balloons", "slug": "balloons", "image": "/images/categories/balloons.png" },
+  { "id": 6, "label": "Combos", "slug": "combos", "image": "/images/categories/combos.png" },
+  { "id": 7, "label": "Gifts", "slug": "gifts", "image": "/images/categories/gifts.png" },
+  { "id": 8, "label": "Moments & Memories", "slug": "moments-memories", "image": "/images/categories/moments-memories.png" },
+]
+
 /** "Gift for everyone" recipient cards. */
 export const GIFT_FOR_CARDS: GiftForCard[] = [
   {
